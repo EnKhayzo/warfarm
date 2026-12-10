@@ -775,7 +775,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": false,
+        "vaulted": true,
         "ducats": 45
     },
     "Cedo Prime Stock": {
@@ -788,7 +788,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": false,
+        "vaulted": true,
         "ducats": 15
     },
     "Daikyu Prime String": {
@@ -853,7 +853,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": false,
+        "vaulted": true,
         "ducats": 45
     },
     "Styanax Prime Blueprint": {
@@ -917,7 +917,7 @@
         "required": 2,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": false,
+        "vaulted": true,
         "ducats": 15
     },
     "Burston Prime Blueprint": {
@@ -982,6 +982,188 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
+        "vaulted": false,
+        "ducats": 15
+    },
+    "Daikyu Prime Upper Limb": {
+        "name": "Upper Limb",
+        "fullName": "Daikyu Prime Upper Limb",
+        "parentItem": "Daikyu Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Daikyu Prime Upper Limb",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Primary Weapon",
+        "vaulted": false,
+        "ducats": 45
+    },
+    "Afentis Prime Barrel": {
+        "name": "Barrel",
+        "fullName": "Afentis Prime Barrel",
+        "parentItem": "Afentis Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Afentis Prime Barrel",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Primary Weapon",
+        "vaulted": false,
+        "ducats": 45
+    },
+    "Yareli Prime Chassis Blueprint": {
+        "name": "Chassis",
+        "fullName": "Yareli Prime Chassis",
+        "parentItem": "Yareli Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Yareli Prime Chassis Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 15
+    },
+    "Vitrica Prime Blueprint": {
+        "name": "Blueprint",
+        "fullName": "Vitrica Prime Blueprint",
+        "parentItem": "Vitrica Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Vitrica Prime Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Melee Weapon",
+        "vaulted": false,
+        "ducats": 15
+    },
+    "Bronco Prime Blueprint": {
+        "name": "Blueprint",
+        "fullName": "Bronco Prime Blueprint",
+        "parentItem": "Bronco Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Bronco Prime Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Secondary Weapon",
+        "vaulted": false,
+        "ducats": 15
+    },
+    "Athodai Prime Barrel": {
+        "name": "Barrel",
+        "fullName": "Athodai Prime Barrel",
+        "parentItem": "Athodai Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Athodai Prime Barrel",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Secondary Weapon",
+        "vaulted": false,
+        "ducats": 100
+    },
+    "Vadarya Prime Receiver": {
+        "name": "Receiver",
+        "fullName": "Vadarya Prime Receiver",
+        "parentItem": "Vadarya Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Vadarya Prime Receiver",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Primary Weapon",
+        "vaulted": false,
+        "ducats": 45
+    },
+    "Styanax Prime Systems Blueprint": {
+        "name": "Systems",
+        "fullName": "Styanax Prime Systems",
+        "parentItem": "Styanax Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Styanax Prime Systems Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 45
+    },
+    "Corufell Prime Stock": {
+        "name": "Stock",
+        "fullName": "Corufell Prime Stock",
+        "parentItem": "Corufell Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Corufell Prime Stock",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Melee Weapon",
+        "vaulted": false,
+        "ducats": 15
+    },
+    "Akjagara Prime Barrel": {
+        "name": "Barrel",
+        "fullName": "Akjagara Prime Barrel",
+        "parentItem": "Akjagara Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Akjagara Prime Barrel",
+        "required": 2,
+        "isAnomalousItemComponent": false,
+        "type": "Secondary Weapon",
+        "vaulted": false,
+        "ducats": 100
+    },
+    "Scindo Prime Handle": {
+        "name": "Handle",
+        "fullName": "Scindo Prime Handle",
+        "parentItem": "Scindo Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Scindo Prime Handle",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Melee Weapon",
+        "vaulted": false,
+        "ducats": 25
+    },
+    "Mag Prime Chassis Blueprint": {
+        "name": "Chassis",
+        "fullName": "Mag Prime Chassis",
+        "parentItem": "Mag Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Mag Prime Chassis Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 45
+    },
+    "Ember Prime Neuroptics Blueprint": {
+        "name": "Neuroptics",
+        "fullName": "Ember Prime Neuroptics",
+        "parentItem": "Ember Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Ember Prime Neuroptics Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 15
+    },
+    "Hikou Prime Blueprint": {
+        "name": "Blueprint",
+        "fullName": "Hikou Prime Blueprint",
+        "parentItem": "Hikou Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Hikou Prime Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Secondary Weapon",
         "vaulted": false,
         "ducats": 15
     },
@@ -1073,7 +1255,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Secondary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Akvasto Prime Link": {
@@ -1099,7 +1281,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Secondary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Vasto Prime Receiver": {
@@ -1112,7 +1294,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Secondary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Zhuge Prime Blueprint": {
@@ -1177,7 +1359,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 65
     },
     "Fragor Prime Blueprint": {
@@ -1203,7 +1385,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Companion",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Akstiletto Prime Receiver": {
@@ -1346,7 +1528,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Fang Prime Blade": {
@@ -1399,6 +1581,58 @@
         "isAnomalousItemComponent": false,
         "type": "Companion",
         "vaulted": true,
+        "ducats": 15
+    },
+    "Boar Prime Stock": {
+        "name": "Stock",
+        "fullName": "Boar Prime Stock",
+        "parentItem": "Boar Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Boar Prime Stock",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Primary Weapon",
+        "vaulted": false,
+        "ducats": 100
+    },
+    "Frost Prime Systems Blueprint": {
+        "name": "Systems",
+        "fullName": "Frost Prime Systems",
+        "parentItem": "Frost Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Frost Prime Systems Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 45
+    },
+    "Mesa Prime Chassis Blueprint": {
+        "name": "Chassis",
+        "fullName": "Mesa Prime Chassis",
+        "parentItem": "Mesa Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Mesa Prime Chassis Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 15
+    },
+    "Vectis Prime Barrel": {
+        "name": "Barrel",
+        "fullName": "Vectis Prime Barrel",
+        "parentItem": "Vectis Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Vectis Prime Barrel",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Primary Weapon",
+        "vaulted": false,
         "ducats": 15
     },
     "Sybaris Prime Blueprint": {
@@ -1515,7 +1749,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Secondary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Baruuk Prime Neuroptics Blueprint": {
@@ -1700,19 +1934,6 @@
         "vaulted": true,
         "ducats": 25
     },
-    "Vectis Prime Barrel": {
-        "name": "Barrel",
-        "fullName": "Vectis Prime Barrel",
-        "parentItem": "Vectis Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Vectis Prime Barrel",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Primary Weapon",
-        "vaulted": true,
-        "ducats": 15
-    },
     "Caliban Prime Systems Blueprint": {
         "name": "Systems",
         "fullName": "Caliban Prime Systems",
@@ -1749,7 +1970,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": false,
+        "vaulted": true,
         "ducats": 15
     },
     "Perigale Prime Stock": {
@@ -1881,6 +2102,32 @@
         "type": "Secondary Weapon",
         "vaulted": false,
         "ducats": 25
+    },
+    "Citrine Prime Blueprint": {
+        "name": "Blueprint",
+        "fullName": "Citrine Prime Blueprint",
+        "parentItem": "Citrine Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Citrine Prime Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 100
+    },
+    "Perigale Prime Receiver": {
+        "name": "Receiver",
+        "fullName": "Perigale Prime Receiver",
+        "parentItem": "Perigale Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Perigale Prime Receiver",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Primary Weapon",
+        "vaulted": false,
+        "ducats": 45
     },
     "Silva & Aegis Prime Blade": {
         "name": "Blade",
@@ -2063,19 +2310,6 @@
         "type": "Primary Weapon",
         "vaulted": true,
         "ducats": 45
-    },
-    "Bronco Prime Blueprint": {
-        "name": "Blueprint",
-        "fullName": "Bronco Prime Blueprint",
-        "parentItem": "Bronco Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Bronco Prime Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Secondary Weapon",
-        "vaulted": false,
-        "ducats": 15
     },
     "Magnus Prime Blueprint": {
         "name": "Blueprint",
@@ -2269,7 +2503,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 65
     },
     "Boar Prime Barrel": {
@@ -2282,7 +2516,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Mag Prime Neuroptics Blueprint": {
@@ -2295,7 +2529,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Latron Prime Barrel": {
@@ -2308,7 +2542,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Frost Prime Neuroptics Blueprint": {
@@ -2321,7 +2555,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Dual Keres Prime Blueprint": {
@@ -2399,7 +2633,7 @@
         "required": 2,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": false,
+        "vaulted": true,
         "ducats": 100
     },
     "Orthos Prime Blade": {
@@ -2425,7 +2659,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 100
     },
     "Glaive Prime Blade": {
@@ -2438,7 +2672,7 @@
         "required": 2,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Sicarus Prime Blueprint": {
@@ -2451,7 +2685,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Secondary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Euphona Prime Receiver": {
@@ -2555,6 +2789,45 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
+        "vaulted": true,
+        "ducats": 45
+    },
+    "Frost Prime Blueprint": {
+        "name": "Blueprint",
+        "fullName": "Frost Prime Blueprint",
+        "parentItem": "Frost Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Frost Prime Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 100
+    },
+    "Redeemer Prime Blueprint": {
+        "name": "Blueprint",
+        "fullName": "Redeemer Prime Blueprint",
+        "parentItem": "Redeemer Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Redeemer Prime Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Melee Weapon",
+        "vaulted": false,
+        "ducats": 45
+    },
+    "Reaper Prime Blade": {
+        "name": "Blade",
+        "fullName": "Reaper Prime Blade",
+        "parentItem": "Reaper Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Reaper Prime Blade",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Melee Weapon",
         "vaulted": false,
         "ducats": 45
     },
@@ -2805,19 +3078,6 @@
         "vaulted": true,
         "ducats": 100
     },
-    "Redeemer Prime Blueprint": {
-        "name": "Blueprint",
-        "fullName": "Redeemer Prime Blueprint",
-        "parentItem": "Redeemer Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Redeemer Prime Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Melee Weapon",
-        "vaulted": true,
-        "ducats": 45
-    },
     "Wukong Prime Neuroptics Blueprint": {
         "name": "Neuroptics",
         "fullName": "Wukong Prime Neuroptics",
@@ -3065,19 +3325,6 @@
         "vaulted": true,
         "ducats": 45
     },
-    "Mesa Prime Chassis Blueprint": {
-        "name": "Chassis",
-        "fullName": "Mesa Prime Chassis",
-        "parentItem": "Mesa Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Mesa Prime Chassis Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Warframe",
-        "vaulted": true,
-        "ducats": 15
-    },
     "Mirage Prime Systems Blueprint": {
         "name": "Systems",
         "fullName": "Mirage Prime Systems",
@@ -3257,7 +3504,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Odonata Prime Harness Blueprint": {
@@ -3270,7 +3517,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "?",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Hikou Prime Pouch": {
@@ -3361,8 +3608,99 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 65
+    },
+    "Kompressa Prime Barrel": {
+        "name": "Barrel",
+        "fullName": "Kompressa Prime Barrel",
+        "parentItem": "Kompressa Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Kompressa Prime Barrel",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Secondary Weapon",
+        "vaulted": false,
+        "ducats": 100
+    },
+    "Rauta Prime Stock": {
+        "name": "Stock",
+        "fullName": "Rauta Prime Stock",
+        "parentItem": "Rauta Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Rauta Prime Stock",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Primary Weapon",
+        "vaulted": false,
+        "ducats": 45
+    },
+    "Steflos Prime Receiver": {
+        "name": "Receiver",
+        "fullName": "Steflos Prime Receiver",
+        "parentItem": "Steflos Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Steflos Prime Receiver",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Primary Weapon",
+        "vaulted": false,
+        "ducats": 15
+    },
+    "Caliban Prime Chassis Blueprint": {
+        "name": "Chassis",
+        "fullName": "Caliban Prime Chassis",
+        "parentItem": "Caliban Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Caliban Prime Chassis Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 15
+    },
+    "Kullervo Prime Neuroptics Blueprint": {
+        "name": "Neuroptics",
+        "fullName": "Kullervo Prime Neuroptics",
+        "parentItem": "Kullervo Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Kullervo Prime Neuroptics Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 100
+    },
+    "Gyre Prime Chassis Blueprint": {
+        "name": "Chassis",
+        "fullName": "Gyre Prime Chassis",
+        "parentItem": "Gyre Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Gyre Prime Chassis Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 45
+    },
+    "Afentis Prime Handle": {
+        "name": "Handle",
+        "fullName": "Afentis Prime Handle",
+        "parentItem": "Afentis Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Afentis Prime Handle",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Primary Weapon",
+        "vaulted": false,
+        "ducats": 15
     },
     "Kronen Prime Blade": {
         "name": "Blade",
@@ -3530,7 +3868,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 100
     },
     "Reaper Prime Blueprint": {
@@ -3543,7 +3881,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Wyrm Prime Carapace": {
@@ -3556,7 +3894,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Companion",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Latron Prime Blueprint": {
@@ -3569,7 +3907,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Limbo Prime Neuroptics Blueprint": {
@@ -3634,7 +3972,7 @@
         "required": 2,
         "isAnomalousItemComponent": false,
         "type": "Secondary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Zephyr Prime Chassis Blueprint": {
@@ -3660,7 +3998,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Odonata Prime Blueprint": {
@@ -3673,7 +4011,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "?",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Bo Prime Ornament": {
@@ -3686,7 +4024,7 @@
         "required": 2,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Larkspur Prime Barrel": {
@@ -3777,7 +4115,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 100
     },
     "Ballistica Prime Upper Limb": {
@@ -3855,7 +4193,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": false,
+        "vaulted": true,
         "ducats": 45
     },
     "Acceltra Prime Blueprint": {
@@ -3894,7 +4232,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "?",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 65
     },
     "Nidus Prime Neuroptics Blueprint": {
@@ -4089,7 +4427,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Companion",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Nikana Prime Hilt": {
@@ -4115,8 +4453,60 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
+    },
+    "Nyx Prime Neuroptics Blueprint": {
+        "name": "Neuroptics",
+        "fullName": "Nyx Prime Neuroptics",
+        "parentItem": "Nyx Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Nyx Prime Neuroptics Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 100
+    },
+    "Volt Prime Chassis Blueprint": {
+        "name": "Chassis",
+        "fullName": "Volt Prime Chassis",
+        "parentItem": "Volt Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Volt Prime Chassis Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 45
+    },
+    "Scindo Prime Blueprint": {
+        "name": "Blueprint",
+        "fullName": "Scindo Prime Blueprint",
+        "parentItem": "Scindo Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Scindo Prime Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Melee Weapon",
+        "vaulted": false,
+        "ducats": 45
+    },
+    "Reaper Prime Handle": {
+        "name": "Handle",
+        "fullName": "Reaper Prime Handle",
+        "parentItem": "Reaper Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Reaper Prime Handle",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Melee Weapon",
+        "vaulted": false,
+        "ducats": 15
     },
     "Nekros Prime Blueprint": {
         "name": "Blueprint",
@@ -4141,7 +4531,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 25
     },
     "Dual Kamas Prime Blueprint": {
@@ -4391,19 +4781,6 @@
         "vaulted": false,
         "ducats": 45
     },
-    "Caliban Prime Chassis Blueprint": {
-        "name": "Chassis",
-        "fullName": "Caliban Prime Chassis",
-        "parentItem": "Caliban Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Caliban Prime Chassis Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Warframe",
-        "vaulted": false,
-        "ducats": 15
-    },
     "Zhuge Prime Grip": {
         "name": "Grip",
         "fullName": "Zhuge Prime Grip",
@@ -4570,7 +4947,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 100
     },
     "Dakra Prime Blueprint": {
@@ -4583,7 +4960,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Ankyros Prime Blade": {
@@ -4596,7 +4973,7 @@
         "required": 2,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 65
     },
     "Boltor Prime Stock": {
@@ -4609,7 +4986,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Mag Prime Systems Blueprint": {
@@ -4622,7 +4999,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Boar Prime Receiver": {
@@ -4635,7 +5012,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Redeemer Prime Handle": {
@@ -4648,7 +5025,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 100
     },
     "Chroma Prime Chassis Blueprint": {
@@ -4674,7 +5051,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Secondary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Ember Prime Systems Blueprint": {
@@ -4687,7 +5064,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Glaive Prime Disc": {
@@ -4700,7 +5077,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Scindo Prime Blade": {
@@ -4859,19 +5236,6 @@
         "vaulted": true,
         "ducats": 100
     },
-    "Vadarya Prime Receiver": {
-        "name": "Receiver",
-        "fullName": "Vadarya Prime Receiver",
-        "parentItem": "Vadarya Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Vadarya Prime Receiver",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Primary Weapon",
-        "vaulted": false,
-        "ducats": 45
-    },
     "Gunsen Prime Handle": {
         "name": "Handle",
         "fullName": "Gunsen Prime Handle",
@@ -4895,7 +5259,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Secondary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 100
     },
     "Wyrm Prime Blueprint": {
@@ -4921,7 +5285,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Latron Prime Receiver": {
@@ -4934,7 +5298,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Sarofang Prime Blade": {
@@ -4976,6 +5340,19 @@
         "vaulted": false,
         "ducats": 45
     },
+    "Nova Prime Blueprint": {
+        "name": "Blueprint",
+        "fullName": "Nova Prime Blueprint",
+        "parentItem": "Nova Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Nova Prime Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 45
+    },
     "Nyx Prime Systems Blueprint": {
         "name": "Systems",
         "fullName": "Nyx Prime Systems",
@@ -4999,7 +5376,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Hikou Prime Stars": {
@@ -5025,21 +5402,8 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 100
-    },
-    "Nova Prime Blueprint": {
-        "name": "Blueprint",
-        "fullName": "Nova Prime Blueprint",
-        "parentItem": "Nova Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Nova Prime Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Warframe",
-        "vaulted": true,
-        "ducats": 45
     },
     "Spira Prime Pouch": {
         "name": "Pouch",
@@ -5103,7 +5467,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Nyx Prime Chassis Blueprint": {
@@ -5118,19 +5482,6 @@
         "type": "Warframe",
         "vaulted": false,
         "ducats": 65
-    },
-    "Hikou Prime Blueprint": {
-        "name": "Blueprint",
-        "fullName": "Hikou Prime Blueprint",
-        "parentItem": "Hikou Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Hikou Prime Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Secondary Weapon",
-        "vaulted": false,
-        "ducats": 15
     },
     "Tigris Prime Blueprint": {
         "name": "Blueprint",
@@ -5183,19 +5534,6 @@
         "type": "Primary Weapon",
         "vaulted": true,
         "ducats": 100
-    },
-    "Gyre Prime Chassis Blueprint": {
-        "name": "Chassis",
-        "fullName": "Gyre Prime Chassis",
-        "parentItem": "Gyre Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Gyre Prime Chassis Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Warframe",
-        "vaulted": false,
-        "ducats": 45
     },
     "Xaku Prime Neuroptics Blueprint": {
         "name": "Neuroptics",
@@ -5324,7 +5662,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "?",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Vauban Prime Chassis Blueprint": {
@@ -5350,7 +5688,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 65
     },
     "Venka Prime Gauntlet": {
@@ -5521,19 +5859,6 @@
         "type": "Warframe",
         "vaulted": false,
         "ducats": 15
-    },
-    "Volt Prime Chassis Blueprint": {
-        "name": "Chassis",
-        "fullName": "Volt Prime Chassis",
-        "parentItem": "Volt Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Volt Prime Chassis Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Warframe",
-        "vaulted": true,
-        "ducats": 45
     },
     "Spira Prime Blade": {
         "name": "Blade",
@@ -5727,7 +6052,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Akstiletto Prime Blueprint": {
@@ -5755,19 +6080,6 @@
         "type": "Secondary Weapon",
         "vaulted": true,
         "ducats": 65
-    },
-    "Yareli Prime Chassis Blueprint": {
-        "name": "Chassis",
-        "fullName": "Yareli Prime Chassis",
-        "parentItem": "Yareli Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Yareli Prime Chassis Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Warframe",
-        "vaulted": false,
-        "ducats": 15
     },
     "Acceltra Prime Barrel": {
         "name": "Barrel",
@@ -5805,34 +6117,21 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": false,
+        "vaulted": true,
         "ducats": 45
     },
-    "Steflos Prime Receiver": {
-        "name": "Receiver",
-        "fullName": "Steflos Prime Receiver",
-        "parentItem": "Steflos Prime",
+    "Kullervo Prime Chassis Blueprint": {
+        "name": "Chassis",
+        "fullName": "Kullervo Prime Chassis",
+        "parentItem": "Kullervo Prime",
         "anomalous": false,
         "category": "components",
-        "id": "Steflos Prime Receiver",
+        "id": "Kullervo Prime Chassis Blueprint",
         "required": 1,
         "isAnomalousItemComponent": false,
-        "type": "Primary Weapon",
+        "type": "Warframe",
         "vaulted": false,
-        "ducats": 15
-    },
-    "Akjagara Prime Barrel": {
-        "name": "Barrel",
-        "fullName": "Akjagara Prime Barrel",
-        "parentItem": "Akjagara Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Akjagara Prime Barrel",
-        "required": 2,
-        "isAnomalousItemComponent": false,
-        "type": "Secondary Weapon",
-        "vaulted": true,
-        "ducats": 100
+        "ducats": 45
     },
     "Akbolto Prime Barrel": {
         "name": "Barrel",
@@ -5873,19 +6172,6 @@
         "vaulted": true,
         "ducats": 15
     },
-    "Boar Prime Stock": {
-        "name": "Stock",
-        "fullName": "Boar Prime Stock",
-        "parentItem": "Boar Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Boar Prime Stock",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Primary Weapon",
-        "vaulted": true,
-        "ducats": 100
-    },
     "Rhino Prime Neuroptics Blueprint": {
         "name": "Neuroptics",
         "fullName": "Rhino Prime Neuroptics",
@@ -5896,7 +6182,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Boltor Prime Receiver": {
@@ -5909,7 +6195,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Ankyros Prime Blueprint": {
@@ -5922,7 +6208,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Phantasma Prime Receiver": {
@@ -5961,21 +6247,8 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
-        "ducats": 100
-    },
-    "Scindo Prime Blueprint": {
-        "name": "Blueprint",
-        "fullName": "Scindo Prime Blueprint",
-        "parentItem": "Scindo Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Scindo Prime Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Melee Weapon",
         "vaulted": false,
-        "ducats": 45
+        "ducats": 100
     },
     "Nyx Prime Blueprint": {
         "name": "Blueprint",
@@ -6026,7 +6299,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Companion",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 65
     },
     "Kavasa Prime Band": {
@@ -6052,7 +6325,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Gauss Prime Chassis Blueprint": {
@@ -6078,21 +6351,8 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": false,
+        "vaulted": true,
         "ducats": 100
-    },
-    "Perigale Prime Receiver": {
-        "name": "Receiver",
-        "fullName": "Perigale Prime Receiver",
-        "parentItem": "Perigale Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Perigale Prime Receiver",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Primary Weapon",
-        "vaulted": false,
-        "ducats": 45
     },
     "Kestrel Prime Blade": {
         "name": "Blade",
@@ -6119,19 +6379,6 @@
         "type": "Warframe",
         "vaulted": false,
         "ducats": 45
-    },
-    "Corufell Prime Stock": {
-        "name": "Stock",
-        "fullName": "Corufell Prime Stock",
-        "parentItem": "Corufell Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Corufell Prime Stock",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Melee Weapon",
-        "vaulted": false,
-        "ducats": 15
     },
     "Chroma Prime Neuroptics Blueprint": {
         "name": "Neuroptics",
@@ -6208,7 +6455,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Dethcube Prime Blueprint": {
@@ -6286,7 +6533,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 100
     },
     "Redeemer Prime Blade": {
@@ -6299,7 +6546,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Nagantaka Prime Stock": {
@@ -6338,7 +6585,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 65
     },
     "Boltor Prime Barrel": {
@@ -6351,7 +6598,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Epitaph Prime Receiver": {
@@ -6389,7 +6636,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 100
     },
     "Frost Prime Chassis Blueprint": {
@@ -6402,20 +6649,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
-        "ducats": 15
-    },
-    "Reaper Prime Handle": {
-        "name": "Handle",
-        "fullName": "Reaper Prime Handle",
-        "parentItem": "Reaper Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Reaper Prime Handle",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Gunsen Prime Blade": {
@@ -6454,20 +6688,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
-        "ducats": 45
-    },
-    "Frost Prime Systems Blueprint": {
-        "name": "Systems",
-        "fullName": "Frost Prime Systems",
-        "parentItem": "Frost Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Frost Prime Systems Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Bo Prime Blueprint": {
@@ -6480,7 +6701,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Wyrm Prime Cerebrum": {
@@ -6493,7 +6714,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Companion",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Latron Prime Stock": {
@@ -6506,7 +6727,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Guandao Prime Handle": {
@@ -6587,19 +6808,6 @@
         "vaulted": true,
         "ducats": 100
     },
-    "Kompressa Prime Barrel": {
-        "name": "Barrel",
-        "fullName": "Kompressa Prime Barrel",
-        "parentItem": "Kompressa Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Kompressa Prime Barrel",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Secondary Weapon",
-        "vaulted": false,
-        "ducats": 100
-    },
     "Kogake Prime Gauntlet": {
         "name": "Gauntlet",
         "fullName": "Kogake Prime Gauntlet",
@@ -6623,7 +6831,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
     },
     "Khora Prime Blueprint": {
@@ -6675,7 +6883,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": false,
+        "vaulted": true,
         "ducats": 100
     },
     "Alternox Prime Barrel": {
@@ -6714,7 +6922,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 100
     },
     "Soma Prime Blueprint": {
@@ -6727,7 +6935,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Soma Prime Barrel": {
@@ -6740,7 +6948,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Dakra Prime Handle": {
@@ -6753,7 +6961,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Stradavar Prime Barrel": {
@@ -6782,19 +6990,6 @@
         "vaulted": true,
         "ducats": 45
     },
-    "Reaper Prime Blade": {
-        "name": "Blade",
-        "fullName": "Reaper Prime Blade",
-        "parentItem": "Reaper Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Reaper Prime Blade",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Melee Weapon",
-        "vaulted": true,
-        "ducats": 45
-    },
     "Nova Prime Chassis Blueprint": {
         "name": "Chassis",
         "fullName": "Nova Prime Chassis",
@@ -6805,7 +7000,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 100
     },
     "Ninkondi Prime Handle": {
@@ -6899,6 +7094,19 @@
         "vaulted": true,
         "ducats": 100
     },
+    "Loki Prime Neuroptics Blueprint": {
+        "name": "Neuroptics",
+        "fullName": "Loki Prime Neuroptics",
+        "parentItem": "Loki Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Loki Prime Neuroptics Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 15
+    },
     "Ballistica Prime Receiver": {
         "name": "Receiver",
         "fullName": "Ballistica Prime Receiver",
@@ -6951,19 +7159,6 @@
         "vaulted": true,
         "ducats": 100
     },
-    "Afentis Prime Handle": {
-        "name": "Handle",
-        "fullName": "Afentis Prime Handle",
-        "parentItem": "Afentis Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Afentis Prime Handle",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Primary Weapon",
-        "vaulted": false,
-        "ducats": 15
-    },
     "Revenant Prime Blueprint": {
         "name": "Blueprint",
         "fullName": "Revenant Prime Blueprint",
@@ -6975,6 +7170,19 @@
         "isAnomalousItemComponent": false,
         "type": "Warframe",
         "vaulted": true,
+        "ducats": 100
+    },
+    "Rauta Prime Blueprint": {
+        "name": "Blueprint",
+        "fullName": "Rauta Prime Blueprint",
+        "parentItem": "Rauta Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Rauta Prime Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Primary Weapon",
+        "vaulted": false,
         "ducats": 100
     },
     "Stradavar Prime Blueprint": {
@@ -7104,7 +7312,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 100
     },
     "Voruna Prime Systems Blueprint": {
@@ -7133,6 +7341,19 @@
         "vaulted": false,
         "ducats": 45
     },
+    "Steflos Prime Stock": {
+        "name": "Stock",
+        "fullName": "Steflos Prime Stock",
+        "parentItem": "Steflos Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Steflos Prime Stock",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Primary Weapon",
+        "vaulted": false,
+        "ducats": 45
+    },
     "Vauban Prime Systems Blueprint": {
         "name": "Systems",
         "fullName": "Vauban Prime Systems",
@@ -7145,6 +7366,19 @@
         "type": "Warframe",
         "vaulted": true,
         "ducats": 100
+    },
+    "Wyrm Prime Systems": {
+        "name": "Systems",
+        "fullName": "Wyrm Prime Systems",
+        "parentItem": "Wyrm Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Wyrm Prime Systems",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Companion",
+        "vaulted": false,
+        "ducats": 45
     },
     "Vauban Prime Neuroptics Blueprint": {
         "name": "Neuroptics",
@@ -7276,19 +7510,6 @@
         "vaulted": true,
         "ducats": 15
     },
-    "Mag Prime Chassis Blueprint": {
-        "name": "Chassis",
-        "fullName": "Mag Prime Chassis",
-        "parentItem": "Mag Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Mag Prime Chassis Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Warframe",
-        "vaulted": true,
-        "ducats": 45
-    },
     "Ember Prime Chassis Blueprint": {
         "name": "Chassis",
         "fullName": "Ember Prime Chassis",
@@ -7299,7 +7520,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Banshee Prime Chassis Blueprint": {
@@ -7315,44 +7536,18 @@
         "vaulted": true,
         "ducats": 100
     },
-    "Scindo Prime Handle": {
-        "name": "Handle",
-        "fullName": "Scindo Prime Handle",
-        "parentItem": "Scindo Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Scindo Prime Handle",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Melee Weapon",
-        "vaulted": false,
-        "ducats": 25
-    },
-    "Citrine Prime Blueprint": {
+    "Boar Prime Blueprint": {
         "name": "Blueprint",
-        "fullName": "Citrine Prime Blueprint",
-        "parentItem": "Citrine Prime",
+        "fullName": "Boar Prime Blueprint",
+        "parentItem": "Boar Prime",
         "anomalous": false,
         "category": "components",
-        "id": "Citrine Prime Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Warframe",
-        "vaulted": false,
-        "ducats": 100
-    },
-    "Daikyu Prime Upper Limb": {
-        "name": "Upper Limb",
-        "fullName": "Daikyu Prime Upper Limb",
-        "parentItem": "Daikyu Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Daikyu Prime Upper Limb",
+        "id": "Boar Prime Blueprint",
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
         "vaulted": false,
-        "ducats": 45
+        "ducats": 15
     },
     "Corvas Prime Barrel": {
         "name": "Barrel",
@@ -7364,45 +7559,6 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Arch Gun",
-        "vaulted": true,
-        "ducats": 100
-    },
-    "Steflos Prime Stock": {
-        "name": "Stock",
-        "fullName": "Steflos Prime Stock",
-        "parentItem": "Steflos Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Steflos Prime Stock",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Primary Weapon",
-        "vaulted": false,
-        "ducats": 45
-    },
-    "Wyrm Prime Systems": {
-        "name": "Systems",
-        "fullName": "Wyrm Prime Systems",
-        "parentItem": "Wyrm Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Wyrm Prime Systems",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Companion",
-        "vaulted": true,
-        "ducats": 45
-    },
-    "Equinox Prime Systems Blueprint": {
-        "name": "Systems",
-        "fullName": "Equinox Prime Systems",
-        "parentItem": "Equinox Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Equinox Prime Systems Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Warframe",
         "vaulted": true,
         "ducats": 100
     },
@@ -7432,18 +7588,31 @@
         "vaulted": false,
         "ducats": 15
     },
-    "Frost Prime Blueprint": {
-        "name": "Blueprint",
-        "fullName": "Frost Prime Blueprint",
-        "parentItem": "Frost Prime",
+    "Equinox Prime Systems Blueprint": {
+        "name": "Systems",
+        "fullName": "Equinox Prime Systems",
+        "parentItem": "Equinox Prime",
         "anomalous": false,
         "category": "components",
-        "id": "Frost Prime Blueprint",
+        "id": "Equinox Prime Systems Blueprint",
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
         "vaulted": true,
         "ducats": 100
+    },
+    "Bo Prime Handle": {
+        "name": "Handle",
+        "fullName": "Bo Prime Handle",
+        "parentItem": "Bo Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Bo Prime Handle",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Melee Weapon",
+        "vaulted": false,
+        "ducats": 45
     },
     "Sicarus Prime Barrel": {
         "name": "Barrel",
@@ -7455,33 +7624,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Secondary Weapon",
-        "vaulted": true,
-        "ducats": 15
-    },
-    "Ember Prime Neuroptics Blueprint": {
-        "name": "Neuroptics",
-        "fullName": "Ember Prime Neuroptics",
-        "parentItem": "Ember Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Ember Prime Neuroptics Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Warframe",
-        "vaulted": true,
-        "ducats": 15
-    },
-    "Boar Prime Blueprint": {
-        "name": "Blueprint",
-        "fullName": "Boar Prime Blueprint",
-        "parentItem": "Boar Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Boar Prime Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Primary Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Kestrel Prime Grip": {
@@ -7520,33 +7663,7 @@
         "required": 2,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
-        "ducats": 15
-    },
-    "Nyx Prime Neuroptics Blueprint": {
-        "name": "Neuroptics",
-        "fullName": "Nyx Prime Neuroptics",
-        "parentItem": "Nyx Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Nyx Prime Neuroptics Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Warframe",
         "vaulted": false,
-        "ducats": 100
-    },
-    "Loki Prime Neuroptics Blueprint": {
-        "name": "Neuroptics",
-        "fullName": "Loki Prime Neuroptics",
-        "parentItem": "Loki Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Loki Prime Neuroptics Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Warframe",
-        "vaulted": true,
         "ducats": 15
     },
     "Panthera Prime Receiver": {
@@ -7574,6 +7691,32 @@
         "type": "Primary Weapon",
         "vaulted": true,
         "ducats": 100
+    },
+    "Kullervo Prime Systems Blueprint": {
+        "name": "Systems",
+        "fullName": "Kullervo Prime Systems",
+        "parentItem": "Kullervo Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Kullervo Prime Systems Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Warframe",
+        "vaulted": false,
+        "ducats": 45
+    },
+    "Corufell Prime Blueprint": {
+        "name": "Blueprint",
+        "fullName": "Corufell Prime Blueprint",
+        "parentItem": "Corufell Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Corufell Prime Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Melee Weapon",
+        "vaulted": false,
+        "ducats": 15
     },
     "Tiberon Prime Barrel": {
         "name": "Barrel",
@@ -7614,18 +7757,31 @@
         "vaulted": false,
         "ducats": 100
     },
-    "Corufell Prime Blueprint": {
-        "name": "Blueprint",
-        "fullName": "Corufell Prime Blueprint",
-        "parentItem": "Corufell Prime",
+    "Rauta Prime Barrel": {
+        "name": "Barrel",
+        "fullName": "Rauta Prime Barrel",
+        "parentItem": "Rauta Prime",
         "anomalous": false,
         "category": "components",
-        "id": "Corufell Prime Blueprint",
+        "id": "Rauta Prime Barrel",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Primary Weapon",
+        "vaulted": false,
+        "ducats": 15
+    },
+    "Vitrica Prime Handle": {
+        "name": "Handle",
+        "fullName": "Vitrica Prime Handle",
+        "parentItem": "Vitrica Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Vitrica Prime Handle",
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
         "vaulted": false,
-        "ducats": 15
+        "ducats": 100
     },
     "Styanax Prime Chassis Blueprint": {
         "name": "Chassis",
@@ -7640,18 +7796,18 @@
         "vaulted": false,
         "ducats": 45
     },
-    "Athodai Prime Barrel": {
-        "name": "Barrel",
-        "fullName": "Athodai Prime Barrel",
-        "parentItem": "Athodai Prime",
+    "Kullervo Prime Blueprint": {
+        "name": "Blueprint",
+        "fullName": "Kullervo Prime Blueprint",
+        "parentItem": "Kullervo Prime",
         "anomalous": false,
         "category": "components",
-        "id": "Athodai Prime Barrel",
+        "id": "Kullervo Prime Blueprint",
         "required": 1,
         "isAnomalousItemComponent": false,
-        "type": "Secondary Weapon",
+        "type": "Warframe",
         "vaulted": false,
-        "ducats": 100
+        "ducats": 15
     },
     "Corufell Prime Receiver": {
         "name": "Receiver",
@@ -7666,32 +7822,6 @@
         "vaulted": false,
         "ducats": 100
     },
-    "Styanax Prime Systems Blueprint": {
-        "name": "Systems",
-        "fullName": "Styanax Prime Systems",
-        "parentItem": "Styanax Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Styanax Prime Systems Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Warframe",
-        "vaulted": false,
-        "ducats": 45
-    },
-    "Afentis Prime Barrel": {
-        "name": "Barrel",
-        "fullName": "Afentis Prime Barrel",
-        "parentItem": "Afentis Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Afentis Prime Barrel",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Primary Weapon",
-        "vaulted": false,
-        "ducats": 45
-    },
     "Citrine Prime Chassis Blueprint": {
         "name": "Chassis",
         "fullName": "Citrine Prime Chassis",
@@ -7705,18 +7835,31 @@
         "vaulted": false,
         "ducats": 15
     },
-    "Bo Prime Handle": {
-        "name": "Handle",
-        "fullName": "Bo Prime Handle",
-        "parentItem": "Bo Prime",
+    "Vitrica Prime Blade": {
+        "name": "Blade",
+        "fullName": "Vitrica Prime Blade",
+        "parentItem": "Vitrica Prime",
         "anomalous": false,
         "category": "components",
-        "id": "Bo Prime Handle",
+        "id": "Vitrica Prime Blade",
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 45
+    },
+    "Rauta Prime Receiver": {
+        "name": "Receiver",
+        "fullName": "Rauta Prime Receiver",
+        "parentItem": "Rauta Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Rauta Prime Receiver",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Primary Weapon",
+        "vaulted": false,
+        "ducats": 100
     },
     "Steflos Prime Blueprint": {
         "name": "Blueprint",
@@ -7887,6 +8030,34 @@
         "isAnomalousItemComponent": false,
         "type": "?",
         "vaulted": true
+    },
+    "Carrier Prime (Built)": {
+        "name": "Built",
+        "fullName": "Carrier Prime (Built)",
+        "parentItem": "Carrier Prime",
+        "anomalous": true,
+        "category": "components",
+        "id": "Carrier Prime (Built)",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Companion",
+        "builtItem": "Carrier Prime",
+        "sourceRewardName": "Carrier Prime",
+        "vaulted": false
+    },
+    "Wyrm Prime (Built)": {
+        "name": "Built",
+        "fullName": "Wyrm Prime (Built)",
+        "parentItem": "Wyrm Prime",
+        "anomalous": true,
+        "category": "components",
+        "id": "Wyrm Prime (Built)",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Companion",
+        "builtItem": "Wyrm Prime",
+        "sourceRewardName": "Wyrm Prime",
+        "vaulted": false
     },
     "Akbronco Prime Bronco Prime": {
         "name": "Bronco Prime",

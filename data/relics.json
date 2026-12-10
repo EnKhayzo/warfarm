@@ -459,7 +459,7 @@
                 "perc": "25.33%"
             }
         },
-        "vaulted": false
+        "vaulted": true
     },
     "Axi A22": {
         "name": "Axi A22",
@@ -492,7 +492,7 @@
                 "perc": "25.33%"
             }
         },
-        "vaulted": false
+        "vaulted": true
     },
     "Axi A23": {
         "name": "Axi A23",
@@ -526,6 +526,105 @@
             }
         },
         "vaulted": true
+    },
+    "Axi A24": {
+        "name": "Axi A24",
+        "category": "relics",
+        "id": "Axi A24",
+        "tier": "Axi",
+        "rewards": {
+            "Alternox Prime Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Daikyu Prime Upper Limb": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Afentis Prime Barrel": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Yareli Prime Chassis Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Vitrica Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Bronco Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
+    "Axi A25": {
+        "name": "Axi A25",
+        "category": "relics",
+        "id": "Axi A25",
+        "tier": "Axi",
+        "rewards": {
+            "Athodai Prime Barrel": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Vadarya Prime Receiver": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Styanax Prime Systems Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Corufell Prime Stock": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Venato Prime Handle": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Fang Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
+    "Axi A27": {
+        "name": "Axi A27",
+        "category": "relics",
+        "id": "Axi A27",
+        "tier": "Axi",
+        "rewards": {
+            "Akjagara Prime Barrel": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Scindo Prime Handle": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Mag Prime Chassis Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Ember Prime Neuroptics Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Hikou Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
     },
     "Axi A3": {
         "name": "Axi A3",
@@ -823,6 +922,39 @@
             }
         },
         "vaulted": true
+    },
+    "Axi B13": {
+        "name": "Axi B13",
+        "category": "relics",
+        "id": "Axi B13",
+        "tier": "Axi",
+        "rewards": {
+            "Boar Prime Stock": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Frost Prime Systems Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Mesa Prime Chassis Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Vectis Prime Barrel": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Carrier Prime (Built)": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
     },
     "Axi B2": {
         "name": "Axi B2",
@@ -1247,6 +1379,39 @@
                 "perc": "25.33%"
             },
             "Bronco Prime Barrel": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
+    "Axi C14": {
+        "name": "Axi C14",
+        "category": "relics",
+        "id": "Axi C14",
+        "tier": "Axi",
+        "rewards": {
+            "Citrine Prime Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Perigale Prime Receiver": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Daikyu Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Vadarya Prime Stock": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Burston Prime Stock": {
                 "rarity": "common",
                 "perc": "25.33%"
             }
@@ -1713,7 +1878,7 @@
                 "perc": "25.33%"
             }
         },
-        "vaulted": false
+        "vaulted": true
     },
     "Axi E1": {
         "name": "Axi E1",
@@ -1879,6 +2044,39 @@
             }
         },
         "vaulted": true
+    },
+    "Axi F6": {
+        "name": "Axi F6",
+        "category": "relics",
+        "id": "Axi F6",
+        "tier": "Axi",
+        "rewards": {
+            "Frost Prime Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Redeemer Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Reaper Prime Blade": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Latron Prime Barrel": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Bronco Prime Barrel": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
     },
     "Axi G1": {
         "name": "Axi G1",
@@ -2870,6 +3068,72 @@
         },
         "vaulted": true
     },
+    "Axi K13": {
+        "name": "Axi K13",
+        "category": "relics",
+        "id": "Axi K13",
+        "tier": "Axi",
+        "rewards": {
+            "Kompressa Prime Barrel": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Rauta Prime Stock": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Kestrel Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Steflos Prime Receiver": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Styanax Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Caliban Prime Chassis Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
+    "Axi K14": {
+        "name": "Axi K14",
+        "category": "relics",
+        "id": "Axi K14",
+        "tier": "Axi",
+        "rewards": {
+            "Kullervo Prime Neuroptics Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Gyre Prime Chassis Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Kompressa Prime Receiver": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Afentis Prime Handle": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Paris Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Lex Prime Barrel": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
     "Axi K2": {
         "name": "Axi K2",
         "category": "relics",
@@ -3761,6 +4025,39 @@
         },
         "vaulted": true
     },
+    "Axi N26": {
+        "name": "Axi N26",
+        "category": "relics",
+        "id": "Axi N26",
+        "tier": "Axi",
+        "rewards": {
+            "Nyx Prime Neuroptics Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Volt Prime Chassis Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Scindo Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Reaper Prime Handle": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Vasto Prime Receiver": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
     "Axi N3": {
         "name": "Axi N3",
         "category": "relics",
@@ -4254,7 +4551,7 @@
                 "perc": "25.33%"
             }
         },
-        "vaulted": false
+        "vaulted": true
     },
     "Axi P2": {
         "name": "Axi P2",
@@ -5108,6 +5405,39 @@
                 "perc": "25.33%"
             },
             "Cedo Prime Stock": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": true
+    },
+    "Axi S22": {
+        "name": "Axi S22",
+        "category": "relics",
+        "id": "Axi S22",
+        "tier": "Axi",
+        "rewards": {
+            "Scindo Prime Blade": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Vasto Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Nova Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Ash Prime Chassis Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Frost Prime Neuroptics Blueprint": {
                 "rarity": "common",
                 "perc": "25.33%"
             }
@@ -6696,6 +7026,39 @@
                 "perc": "25.33%"
             }
         },
+        "vaulted": true
+    },
+    "Lith A14": {
+        "name": "Lith A14",
+        "category": "relics",
+        "id": "Lith A14",
+        "tier": "Lith",
+        "rewards": {
+            "Alternox Prime Stock": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Kullervo Prime Chassis Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Athodai Prime Receiver": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Braton Prime Stock": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Orthos Prime Handle": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
         "vaulted": false
     },
     "Lith A2": {
@@ -7587,7 +7950,7 @@
                 "perc": "25.33%"
             }
         },
-        "vaulted": false
+        "vaulted": true
     },
     "Lith C2": {
         "name": "Lith C2",
@@ -8441,6 +8804,72 @@
                 "perc": "25.33%"
             },
             "Paris Prime Lower Limb": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": true
+    },
+    "Lith G15": {
+        "name": "Lith G15",
+        "category": "relics",
+        "id": "Lith G15",
+        "tier": "Lith",
+        "rewards": {
+            "Gyre Prime Neuroptics Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Paris Prime Grip": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Fang Prime Blade": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Akbronco Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Lex Prime Receiver": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
+    "Lith G16": {
+        "name": "Lith G16",
+        "category": "relics",
+        "id": "Lith G16",
+        "tier": "Lith",
+        "rewards": {
+            "Glaive Prime Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Boltor Prime Receiver": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Sicarus Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Rhino Prime Systems Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Bronco Prime Receiver": {
                 "rarity": "common",
                 "perc": "25.33%"
             }
@@ -9732,7 +10161,7 @@
                 "perc": "25.33%"
             }
         },
-        "vaulted": false
+        "vaulted": true
     },
     "Lith M1": {
         "name": "Lith M1",
@@ -9799,6 +10228,72 @@
             }
         },
         "vaulted": true
+    },
+    "Lith M11": {
+        "name": "Lith M11",
+        "category": "relics",
+        "id": "Lith M11",
+        "tier": "Lith",
+        "rewards": {
+            "Mag Prime Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Akjagara Prime Link": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Volt Prime Systems Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Bo Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Wyrm Prime Cerebrum": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
+    "Lith M12": {
+        "name": "Lith M12",
+        "category": "relics",
+        "id": "Lith M12",
+        "tier": "Lith",
+        "rewards": {
+            "Mesa Prime Neuroptics Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Vectis Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Nyx Prime Chassis Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Bo Prime Ornament": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Mag Prime Systems Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
     },
     "Lith M2": {
         "name": "Lith M2",
@@ -10460,6 +10955,39 @@
         },
         "vaulted": true
     },
+    "Lith N27": {
+        "name": "Lith N27",
+        "category": "relics",
+        "id": "Lith N27",
+        "tier": "Lith",
+        "rewards": {
+            "Nova Prime Chassis Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Dakra Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Ash Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Hikou Prime Stars": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Reaper Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
     "Lith N3": {
         "name": "Lith N3",
         "category": "relics",
@@ -10823,6 +11351,39 @@
         },
         "vaulted": true
     },
+    "Lith O8": {
+        "name": "Lith O8",
+        "category": "relics",
+        "id": "Lith O8",
+        "tier": "Lith",
+        "rewards": {
+            "Odonata Prime Wings Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Mesa Prime Systems Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Redeemer Prime Blade": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Loki Prime Neuroptics Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Latron Prime Receiver": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
     "Lith P1": {
         "name": "Lith P1",
         "category": "relics",
@@ -10855,6 +11416,39 @@
             }
         },
         "vaulted": true
+    },
+    "Lith P10": {
+        "name": "Lith P10",
+        "category": "relics",
+        "id": "Lith P10",
+        "tier": "Lith",
+        "rewards": {
+            "Perigale Prime Barrel": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Yareli Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Daikyu Prime Lower Limb": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Caliban Prime Chassis Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Burston Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
     },
     "Lith P2": {
         "name": "Lith P2",
@@ -11383,6 +11977,39 @@
             }
         },
         "vaulted": true
+    },
+    "Lith R6": {
+        "name": "Lith R6",
+        "category": "relics",
+        "id": "Lith R6",
+        "tier": "Lith",
+        "rewards": {
+            "Rauta Prime Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Fang Prime Handle": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Perigale Prime Stock": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Kompressa Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Styanax Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
     },
     "Lith S1": {
         "name": "Lith S1",
@@ -12603,6 +13230,39 @@
                 "perc": "25.33%"
             }
         },
+        "vaulted": true
+    },
+    "Lith V12": {
+        "name": "Lith V12",
+        "category": "relics",
+        "id": "Lith V12",
+        "tier": "Lith",
+        "rewards": {
+            "Voruna Prime Systems Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Steflos Prime Stock": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Vadarya Prime Barrel": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Paris Prime String": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Braton Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Bronco Prime Receiver": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
         "vaulted": false
     },
     "Lith V2": {
@@ -12637,6 +13297,39 @@
             }
         },
         "vaulted": true
+    },
+    "Lith V20": {
+        "name": "Lith V20",
+        "category": "relics",
+        "id": "Lith V20",
+        "tier": "Lith",
+        "rewards": {
+            "Vectis Prime Receiver": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Wyrm Prime Systems": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Latron Prime Stock": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Mag Prime Neuroptics Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Volt Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
     },
     "Lith V3": {
         "name": "Lith V3",
@@ -13661,6 +14354,39 @@
         },
         "vaulted": true
     },
+    "Meso B14": {
+        "name": "Meso B14",
+        "category": "relics",
+        "id": "Meso B14",
+        "tier": "Meso",
+        "rewards": {
+            "Boltor Prime Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Glaive Prime Disc": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Rhino Prime Chassis Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Akbronco Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Ankyros Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
     "Meso B2": {
         "name": "Meso B2",
         "category": "relics",
@@ -14022,6 +14748,39 @@
                 "perc": "25.33%"
             }
         },
+        "vaulted": true
+    },
+    "Meso C16": {
+        "name": "Meso C16",
+        "category": "relics",
+        "id": "Meso C16",
+        "tier": "Meso",
+        "rewards": {
+            "Carrier Prime Cerebrum": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Ash Prime Neuroptics Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Ember Prime Chassis Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Boar Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Odonata Prime Systems Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
         "vaulted": false
     },
     "Meso C2": {
@@ -14317,6 +15076,39 @@
         },
         "vaulted": true
     },
+    "Meso D10": {
+        "name": "Meso D10",
+        "category": "relics",
+        "id": "Meso D10",
+        "tier": "Meso",
+        "rewards": {
+            "Daikyu Prime Grip": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Sarofang Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Voruna Prime Chassis Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Perigale Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Gyre Prime Systems Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
     "Meso D2": {
         "name": "Meso D2",
         "category": "relics",
@@ -14546,7 +15338,7 @@
                 "perc": "25.33%"
             }
         },
-        "vaulted": false
+        "vaulted": true
     },
     "Meso D9": {
         "name": "Meso D9",
@@ -14579,7 +15371,7 @@
                 "perc": "25.33%"
             }
         },
-        "vaulted": false
+        "vaulted": true
     },
     "Meso E1": {
         "name": "Meso E1",
@@ -14844,6 +15636,39 @@
             }
         },
         "vaulted": true
+    },
+    "Meso E9": {
+        "name": "Meso E9",
+        "category": "relics",
+        "id": "Meso E9",
+        "tier": "Meso",
+        "rewards": {
+            "Ember Prime Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Bo Prime Handle": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Nyx Prime Systems Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Akjagara Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Carrier Prime Carapace": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
     },
     "Meso F1": {
         "name": "Meso F1",
@@ -18079,6 +18904,39 @@
         },
         "vaulted": true
     },
+    "Meso S16": {
+        "name": "Meso S16",
+        "category": "relics",
+        "id": "Meso S16",
+        "tier": "Meso",
+        "rewards": {
+            "Steflos Prime Barrel": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Kullervo Prime Systems Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Venato Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Corufell Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Bronco Prime Barrel": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Alternox Prime Receiver": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
     "Meso S2": {
         "name": "Meso S2",
         "category": "relics",
@@ -18111,6 +18969,72 @@
             }
         },
         "vaulted": true
+    },
+    "Meso S23": {
+        "name": "Meso S23",
+        "category": "relics",
+        "id": "Meso S23",
+        "tier": "Meso",
+        "rewards": {
+            "Soma Prime Stock": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Boar Prime Barrel": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Nova Prime Systems Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Hikou Prime Pouch": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Carrier Prime Systems": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
+    "Meso S24": {
+        "name": "Meso S24",
+        "category": "relics",
+        "id": "Meso S24",
+        "tier": "Meso",
+        "rewards": {
+            "Sicarus Prime Receiver": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Rhino Prime Neuroptics Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Ankyros Prime Blade": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Boltor Prime Barrel": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Bronco Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
     },
     "Meso S3": {
         "name": "Meso S3",
@@ -18902,6 +19826,72 @@
                 "perc": "25.33%"
             }
         },
+        "vaulted": true
+    },
+    "Meso V18": {
+        "name": "Meso V18",
+        "category": "relics",
+        "id": "Meso V18",
+        "tier": "Meso",
+        "rewards": {
+            "Vadarya Prime Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Orthos Prime Blade": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Caliban Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Rauta Prime Barrel": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Burston Prime Receiver": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Athodai Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
+    "Meso V19": {
+        "name": "Meso V19",
+        "category": "relics",
+        "id": "Meso V19",
+        "tier": "Meso",
+        "rewards": {
+            "Volt Prime Neuroptics Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Vectis Prime Stock": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Soma Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Dakra Prime Handle": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Wyrm Prime (Built)": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
         "vaulted": false
     },
     "Meso V2": {
@@ -18936,6 +19926,39 @@
             }
         },
         "vaulted": true
+    },
+    "Meso V20": {
+        "name": "Meso V20",
+        "category": "relics",
+        "id": "Meso V20",
+        "tier": "Meso",
+        "rewards": {
+            "Vitrica Prime Handle": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Kompressa Prime Receiver": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Kestrel Prime Blade": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Paris Prime Upper Limb": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Vadarya Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
     },
     "Meso V3": {
         "name": "Meso V3",
@@ -19892,6 +20915,39 @@
                 "perc": "25.33%"
             }
         },
+        "vaulted": true
+    },
+    "Neo A17": {
+        "name": "Neo A17",
+        "category": "relics",
+        "id": "Neo A17",
+        "tier": "Neo",
+        "rewards": {
+            "Afentis Prime Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Alternox Prime Barrel": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Kullervo Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Sarofang Prime Handle": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Daikyu Prime String": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
         "vaulted": false
     },
     "Neo A2": {
@@ -19926,6 +20982,39 @@
             }
         },
         "vaulted": true
+    },
+    "Neo A26": {
+        "name": "Neo A26",
+        "category": "relics",
+        "id": "Neo A26",
+        "tier": "Neo",
+        "rewards": {
+            "Ash Prime Systems Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Soma Prime Receiver": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Boar Prime Receiver": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Frost Prime Chassis Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Loki Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
     },
     "Neo A3": {
         "name": "Neo A3",
@@ -20552,6 +21641,39 @@
                 "perc": "25.33%"
             }
         },
+        "vaulted": true
+    },
+    "Neo C12": {
+        "name": "Neo C12",
+        "category": "relics",
+        "id": "Neo C12",
+        "tier": "Neo",
+        "rewards": {
+            "Caliban Prime Systems Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Vitrica Prime Blade": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Gyre Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Lex Prime Receiver": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Burston Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
         "vaulted": false
     },
     "Neo C2": {
@@ -20883,6 +22005,39 @@
             }
         },
         "vaulted": true
+    },
+    "Neo D11": {
+        "name": "Neo D11",
+        "category": "relics",
+        "id": "Neo D11",
+        "tier": "Neo",
+        "rewards": {
+            "Dakra Prime Blade": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Loki Prime Chassis Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Akjagara Prime Receiver": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Vasto Prime Barrel": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Nova Prime Neuroptics Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
     },
     "Neo D2": {
         "name": "Neo D2",
@@ -22434,6 +23589,39 @@
             }
         },
         "vaulted": true
+    },
+    "Neo L9": {
+        "name": "Neo L9",
+        "category": "relics",
+        "id": "Neo L9",
+        "tier": "Neo",
+        "rewards": {
+            "Loki Prime Systems Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Odonata Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Mesa Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Soma Prime Barrel": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Wyrm Prime Carapace": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
     },
     "Neo M1": {
         "name": "Neo M1",
@@ -24151,6 +25339,105 @@
         },
         "vaulted": true
     },
+    "Neo R6": {
+        "name": "Neo R6",
+        "category": "relics",
+        "id": "Neo R6",
+        "tier": "Neo",
+        "rewards": {
+            "Rauta Prime Receiver": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Akbronco Prime Link": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Voruna Prime Neuroptics Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Paris Prime Lower Limb": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Citrine Prime Chassis Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Braton Prime Barrel": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
+    "Neo R7": {
+        "name": "Neo R7",
+        "category": "relics",
+        "id": "Neo R7",
+        "tier": "Neo",
+        "rewards": {
+            "Redeemer Prime Handle": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Latron Prime Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Ember Prime Systems Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Nyx Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Forma Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Odonata Prime Harness Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
+    "Neo R8": {
+        "name": "Neo R8",
+        "category": "relics",
+        "id": "Neo R8",
+        "tier": "Neo",
+        "rewards": {
+            "Rhino Prime Blueprint": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Glaive Prime Blade": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Ankyros Prime Gauntlet": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Boltor Prime Stock": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Sicarus Prime Barrel": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": false
+    },
     "Neo S1": {
         "name": "Neo S1",
         "category": "relics",
@@ -25304,7 +26591,7 @@
                 "perc": "25.33%"
             }
         },
-        "vaulted": false
+        "vaulted": true
     },
     "Neo V2": {
         "name": "Neo V2",
