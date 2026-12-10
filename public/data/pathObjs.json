@@ -412,6 +412,69 @@
         "routeId": "ProteaPrime",
         "id": "Protea Prime"
     },
+    "/prime/items/YareliPrime": {
+        "title": "Yareli Prime",
+        "category": "items",
+        "route": "/prime/items/YareliPrime",
+        "routeId": "YareliPrime",
+        "id": "Yareli Prime"
+    },
+    "/prime/items/VitricaPrime": {
+        "title": "Vitrica Prime",
+        "category": "items",
+        "route": "/prime/items/VitricaPrime",
+        "routeId": "VitricaPrime",
+        "id": "Vitrica Prime"
+    },
+    "/prime/items/AthodaiPrime": {
+        "title": "Athodai Prime",
+        "category": "items",
+        "route": "/prime/items/AthodaiPrime",
+        "routeId": "AthodaiPrime",
+        "id": "Athodai Prime"
+    },
+    "/prime/items/CorufellPrime": {
+        "title": "Corufell Prime",
+        "category": "items",
+        "route": "/prime/items/CorufellPrime",
+        "routeId": "CorufellPrime",
+        "id": "Corufell Prime"
+    },
+    "/prime/items/AkjagaraPrime": {
+        "title": "Akjagara Prime",
+        "category": "items",
+        "route": "/prime/items/AkjagaraPrime",
+        "routeId": "AkjagaraPrime",
+        "id": "Akjagara Prime"
+    },
+    "/prime/items/ScindoPrime": {
+        "title": "Scindo Prime",
+        "category": "items",
+        "route": "/prime/items/ScindoPrime",
+        "routeId": "ScindoPrime",
+        "id": "Scindo Prime"
+    },
+    "/prime/items/MagPrime": {
+        "title": "Mag Prime",
+        "category": "items",
+        "route": "/prime/items/MagPrime",
+        "routeId": "MagPrime",
+        "id": "Mag Prime"
+    },
+    "/prime/items/EmberPrime": {
+        "title": "Ember Prime",
+        "category": "items",
+        "route": "/prime/items/EmberPrime",
+        "routeId": "EmberPrime",
+        "id": "Ember Prime"
+    },
+    "/prime/items/HikouPrime": {
+        "title": "Hikou Prime",
+        "category": "items",
+        "route": "/prime/items/HikouPrime",
+        "routeId": "HikouPrime",
+        "id": "Hikou Prime"
+    },
     "/prime/items/HydroidPrime": {
         "title": "Hydroid Prime",
         "category": "items",
@@ -538,12 +601,33 @@
         "routeId": "NautilusPrime",
         "id": "Nautilus Prime"
     },
-    "/prime/items/AkjagaraPrime": {
-        "title": "Akjagara Prime",
+    "/prime/items/BoarPrime": {
+        "title": "Boar Prime",
         "category": "items",
-        "route": "/prime/items/AkjagaraPrime",
-        "routeId": "AkjagaraPrime",
-        "id": "Akjagara Prime"
+        "route": "/prime/items/BoarPrime",
+        "routeId": "BoarPrime",
+        "id": "Boar Prime"
+    },
+    "/prime/items/FrostPrime": {
+        "title": "Frost Prime",
+        "category": "items",
+        "route": "/prime/items/FrostPrime",
+        "routeId": "FrostPrime",
+        "id": "Frost Prime"
+    },
+    "/prime/items/MesaPrime": {
+        "title": "Mesa Prime",
+        "category": "items",
+        "route": "/prime/items/MesaPrime",
+        "routeId": "MesaPrime",
+        "id": "Mesa Prime"
+    },
+    "/prime/items/VectisPrime": {
+        "title": "Vectis Prime",
+        "category": "items",
+        "route": "/prime/items/VectisPrime",
+        "routeId": "VectisPrime",
+        "id": "Vectis Prime"
     },
     "/prime/items/BaruukPrime": {
         "title": "Baruuk Prime",
@@ -594,13 +678,6 @@
         "routeId": "OkinaPrime",
         "id": "Okina Prime"
     },
-    "/prime/items/VectisPrime": {
-        "title": "Vectis Prime",
-        "category": "items",
-        "route": "/prime/items/VectisPrime",
-        "routeId": "VectisPrime",
-        "id": "Vectis Prime"
-    },
     "/prime/items/CalibanPrime": {
         "title": "Caliban Prime",
         "category": "items",
@@ -628,13 +705,6 @@
         "route": "/prime/items/KestrelPrime",
         "routeId": "KestrelPrime",
         "id": "Kestrel Prime"
-    },
-    "/prime/items/CorufellPrime": {
-        "title": "Corufell Prime",
-        "category": "items",
-        "route": "/prime/items/CorufellPrime",
-        "routeId": "CorufellPrime",
-        "id": "Corufell Prime"
     },
     "/prime/items/SarofangPrime": {
         "title": "Sarofang Prime",
@@ -741,33 +811,12 @@
         "routeId": "DakraPrime",
         "id": "Dakra Prime"
     },
-    "/prime/items/BoarPrime": {
-        "title": "Boar Prime",
-        "category": "items",
-        "route": "/prime/items/BoarPrime",
-        "routeId": "BoarPrime",
-        "id": "Boar Prime"
-    },
-    "/prime/items/MagPrime": {
-        "title": "Mag Prime",
-        "category": "items",
-        "route": "/prime/items/MagPrime",
-        "routeId": "MagPrime",
-        "id": "Mag Prime"
-    },
     "/prime/items/LatronPrime": {
         "title": "Latron Prime",
         "category": "items",
         "route": "/prime/items/LatronPrime",
         "routeId": "LatronPrime",
         "id": "Latron Prime"
-    },
-    "/prime/items/FrostPrime": {
-        "title": "Frost Prime",
-        "category": "items",
-        "route": "/prime/items/FrostPrime",
-        "routeId": "FrostPrime",
-        "id": "Frost Prime"
     },
     "/prime/items/DualKeresPrime": {
         "title": "Dual Keres Prime",
@@ -782,13 +831,6 @@
         "route": "/prime/items/AkariusPrime",
         "routeId": "AkariusPrime",
         "id": "Akarius Prime"
-    },
-    "/prime/items/EmberPrime": {
-        "title": "Ember Prime",
-        "category": "items",
-        "route": "/prime/items/EmberPrime",
-        "routeId": "EmberPrime",
-        "id": "Ember Prime"
     },
     "/prime/items/GlaivePrime": {
         "title": "Glaive Prime",
@@ -824,6 +866,20 @@
         "route": "/prime/items/MasseterPrime",
         "routeId": "MasseterPrime",
         "id": "Masseter Prime"
+    },
+    "/prime/items/RedeemerPrime": {
+        "title": "Redeemer Prime",
+        "category": "items",
+        "route": "/prime/items/RedeemerPrime",
+        "routeId": "RedeemerPrime",
+        "id": "Redeemer Prime"
+    },
+    "/prime/items/ReaperPrime": {
+        "title": "Reaper Prime",
+        "category": "items",
+        "route": "/prime/items/ReaperPrime",
+        "routeId": "ReaperPrime",
+        "id": "Reaper Prime"
     },
     "/prime/items/GalatinePrime": {
         "title": "Galatine Prime",
@@ -888,13 +944,6 @@
         "routeId": "SevagothPrime",
         "id": "Sevagoth Prime"
     },
-    "/prime/items/RedeemerPrime": {
-        "title": "Redeemer Prime",
-        "category": "items",
-        "route": "/prime/items/RedeemerPrime",
-        "routeId": "RedeemerPrime",
-        "id": "Redeemer Prime"
-    },
     "/prime/items/KronenPrime": {
         "title": "Kronen Prime",
         "category": "items",
@@ -923,13 +972,6 @@
         "routeId": "AstillaPrime",
         "id": "Astilla Prime"
     },
-    "/prime/items/MesaPrime": {
-        "title": "Mesa Prime",
-        "category": "items",
-        "route": "/prime/items/MesaPrime",
-        "routeId": "MesaPrime",
-        "id": "Mesa Prime"
-    },
     "/prime/items/DethcubePrime": {
         "title": "Dethcube Prime",
         "category": "items",
@@ -951,12 +993,33 @@
         "routeId": "OdonataPrime",
         "id": "Odonata Prime"
     },
-    "/prime/items/HikouPrime": {
-        "title": "Hikou Prime",
+    "/prime/items/RautaPrime": {
+        "title": "Rauta Prime",
         "category": "items",
-        "route": "/prime/items/HikouPrime",
-        "routeId": "HikouPrime",
-        "id": "Hikou Prime"
+        "route": "/prime/items/RautaPrime",
+        "routeId": "RautaPrime",
+        "id": "Rauta Prime"
+    },
+    "/prime/items/SteflosPrime": {
+        "title": "Steflos Prime",
+        "category": "items",
+        "route": "/prime/items/SteflosPrime",
+        "routeId": "SteflosPrime",
+        "id": "Steflos Prime"
+    },
+    "/prime/items/KullervoPrime": {
+        "title": "Kullervo Prime",
+        "category": "items",
+        "route": "/prime/items/KullervoPrime",
+        "routeId": "KullervoPrime",
+        "id": "Kullervo Prime"
+    },
+    "/prime/items/GyrePrime": {
+        "title": "Gyre Prime",
+        "category": "items",
+        "route": "/prime/items/GyrePrime",
+        "routeId": "GyrePrime",
+        "id": "Gyre Prime"
     },
     "/prime/items/OctaviaPrime": {
         "title": "Octavia Prime",
@@ -971,13 +1034,6 @@
         "route": "/prime/items/LokiPrime",
         "routeId": "LokiPrime",
         "id": "Loki Prime"
-    },
-    "/prime/items/ReaperPrime": {
-        "title": "Reaper Prime",
-        "category": "items",
-        "route": "/prime/items/ReaperPrime",
-        "routeId": "ReaperPrime",
-        "id": "Reaper Prime"
     },
     "/prime/items/WyrmPrime": {
         "title": "Wyrm Prime",
@@ -1014,19 +1070,19 @@
         "routeId": "AkmagnusPrime",
         "id": "Akmagnus Prime"
     },
+    "/prime/items/NyxPrime": {
+        "title": "Nyx Prime",
+        "category": "items",
+        "route": "/prime/items/NyxPrime",
+        "routeId": "NyxPrime",
+        "id": "Nyx Prime"
+    },
     "/prime/items/VenkaPrime": {
         "title": "Venka Prime",
         "category": "items",
         "route": "/prime/items/VenkaPrime",
         "routeId": "VenkaPrime",
         "id": "Venka Prime"
-    },
-    "/prime/items/AthodaiPrime": {
-        "title": "Athodai Prime",
-        "category": "items",
-        "route": "/prime/items/AthodaiPrime",
-        "routeId": "AthodaiPrime",
-        "id": "Athodai Prime"
     },
     "/prime/items/GunsenPrime": {
         "title": "Gunsen Prime",
@@ -1063,13 +1119,6 @@
         "routeId": "BoltorPrime",
         "id": "Boltor Prime"
     },
-    "/prime/items/ScindoPrime": {
-        "title": "Scindo Prime",
-        "category": "items",
-        "route": "/prime/items/ScindoPrime",
-        "routeId": "ScindoPrime",
-        "id": "Scindo Prime"
-    },
     "/prime/items/GuandaoPrime": {
         "title": "Guandao Prime",
         "category": "items",
@@ -1077,26 +1126,12 @@
         "routeId": "GuandaoPrime",
         "id": "Guandao Prime"
     },
-    "/prime/items/SteflosPrime": {
-        "title": "Steflos Prime",
+    "/prime/items/NovaPrime": {
+        "title": "Nova Prime",
         "category": "items",
-        "route": "/prime/items/SteflosPrime",
-        "routeId": "SteflosPrime",
-        "id": "Steflos Prime"
-    },
-    "/prime/items/GyrePrime": {
-        "title": "Gyre Prime",
-        "category": "items",
-        "route": "/prime/items/GyrePrime",
-        "routeId": "GyrePrime",
-        "id": "Gyre Prime"
-    },
-    "/prime/items/NyxPrime": {
-        "title": "Nyx Prime",
-        "category": "items",
-        "route": "/prime/items/NyxPrime",
-        "routeId": "NyxPrime",
-        "id": "Nyx Prime"
+        "route": "/prime/items/NovaPrime",
+        "routeId": "NovaPrime",
+        "id": "Nova Prime"
     },
     "/prime/items/SomaPrime": {
         "title": "Soma Prime",
@@ -1104,13 +1139,6 @@
         "route": "/prime/items/SomaPrime",
         "routeId": "SomaPrime",
         "id": "Soma Prime"
-    },
-    "/prime/items/NovaPrime": {
-        "title": "Nova Prime",
-        "category": "items",
-        "route": "/prime/items/NovaPrime",
-        "routeId": "NovaPrime",
-        "id": "Nova Prime"
     },
     "/prime/items/SpiraPrime": {
         "title": "Spira Prime",
@@ -1132,13 +1160,6 @@
         "route": "/prime/items/ValkyrPrime",
         "routeId": "ValkyrPrime",
         "id": "Valkyr Prime"
-    },
-    "/prime/items/YareliPrime": {
-        "title": "Yareli Prime",
-        "category": "items",
-        "route": "/prime/items/YareliPrime",
-        "routeId": "YareliPrime",
-        "id": "Yareli Prime"
     },
     "/prime/components/AkstilettoPrimeBarrel": {
         "title": "Akstiletto Prime Barrel",
@@ -1672,6 +1693,104 @@
         "routeId": "BurstonPrimeStock",
         "id": "Burston Prime Stock"
     },
+    "/prime/components/DaikyuPrimeUpperLimb": {
+        "title": "Daikyu Prime Upper Limb",
+        "category": "components",
+        "route": "/prime/components/DaikyuPrimeUpperLimb",
+        "routeId": "DaikyuPrimeUpperLimb",
+        "id": "Daikyu Prime Upper Limb"
+    },
+    "/prime/components/AfentisPrimeBarrel": {
+        "title": "Afentis Prime Barrel",
+        "category": "components",
+        "route": "/prime/components/AfentisPrimeBarrel",
+        "routeId": "AfentisPrimeBarrel",
+        "id": "Afentis Prime Barrel"
+    },
+    "/prime/components/YareliPrimeChassisBlueprint": {
+        "title": "Yareli Prime Chassis",
+        "category": "components",
+        "route": "/prime/components/YareliPrimeChassisBlueprint",
+        "routeId": "YareliPrimeChassisBlueprint",
+        "id": "Yareli Prime Chassis Blueprint"
+    },
+    "/prime/components/VitricaPrimeBlueprint": {
+        "title": "Vitrica Prime Blueprint",
+        "category": "components",
+        "route": "/prime/components/VitricaPrimeBlueprint",
+        "routeId": "VitricaPrimeBlueprint",
+        "id": "Vitrica Prime Blueprint"
+    },
+    "/prime/components/BroncoPrimeBlueprint": {
+        "title": "Bronco Prime Blueprint",
+        "category": "components",
+        "route": "/prime/components/BroncoPrimeBlueprint",
+        "routeId": "BroncoPrimeBlueprint",
+        "id": "Bronco Prime Blueprint"
+    },
+    "/prime/components/AthodaiPrimeBarrel": {
+        "title": "Athodai Prime Barrel",
+        "category": "components",
+        "route": "/prime/components/AthodaiPrimeBarrel",
+        "routeId": "AthodaiPrimeBarrel",
+        "id": "Athodai Prime Barrel"
+    },
+    "/prime/components/VadaryaPrimeReceiver": {
+        "title": "Vadarya Prime Receiver",
+        "category": "components",
+        "route": "/prime/components/VadaryaPrimeReceiver",
+        "routeId": "VadaryaPrimeReceiver",
+        "id": "Vadarya Prime Receiver"
+    },
+    "/prime/components/StyanaxPrimeSystemsBlueprint": {
+        "title": "Styanax Prime Systems",
+        "category": "components",
+        "route": "/prime/components/StyanaxPrimeSystemsBlueprint",
+        "routeId": "StyanaxPrimeSystemsBlueprint",
+        "id": "Styanax Prime Systems Blueprint"
+    },
+    "/prime/components/CorufellPrimeStock": {
+        "title": "Corufell Prime Stock",
+        "category": "components",
+        "route": "/prime/components/CorufellPrimeStock",
+        "routeId": "CorufellPrimeStock",
+        "id": "Corufell Prime Stock"
+    },
+    "/prime/components/AkjagaraPrimeBarrel": {
+        "title": "Akjagara Prime Barrel",
+        "category": "components",
+        "route": "/prime/components/AkjagaraPrimeBarrel",
+        "routeId": "AkjagaraPrimeBarrel",
+        "id": "Akjagara Prime Barrel"
+    },
+    "/prime/components/ScindoPrimeHandle": {
+        "title": "Scindo Prime Handle",
+        "category": "components",
+        "route": "/prime/components/ScindoPrimeHandle",
+        "routeId": "ScindoPrimeHandle",
+        "id": "Scindo Prime Handle"
+    },
+    "/prime/components/MagPrimeChassisBlueprint": {
+        "title": "Mag Prime Chassis",
+        "category": "components",
+        "route": "/prime/components/MagPrimeChassisBlueprint",
+        "routeId": "MagPrimeChassisBlueprint",
+        "id": "Mag Prime Chassis Blueprint"
+    },
+    "/prime/components/EmberPrimeNeuropticsBlueprint": {
+        "title": "Ember Prime Neuroptics",
+        "category": "components",
+        "route": "/prime/components/EmberPrimeNeuropticsBlueprint",
+        "routeId": "EmberPrimeNeuropticsBlueprint",
+        "id": "Ember Prime Neuroptics Blueprint"
+    },
+    "/prime/components/HikouPrimeBlueprint": {
+        "title": "Hikou Prime Blueprint",
+        "category": "components",
+        "route": "/prime/components/HikouPrimeBlueprint",
+        "routeId": "HikouPrimeBlueprint",
+        "id": "Hikou Prime Blueprint"
+    },
     "/prime/components/HydroidPrimeNeuropticsBlueprint": {
         "title": "Hydroid Prime Neuroptics",
         "category": "components",
@@ -1896,6 +2015,34 @@
         "routeId": "NautilusPrimeCarapace",
         "id": "Nautilus Prime Carapace"
     },
+    "/prime/components/BoarPrimeStock": {
+        "title": "Boar Prime Stock",
+        "category": "components",
+        "route": "/prime/components/BoarPrimeStock",
+        "routeId": "BoarPrimeStock",
+        "id": "Boar Prime Stock"
+    },
+    "/prime/components/FrostPrimeSystemsBlueprint": {
+        "title": "Frost Prime Systems",
+        "category": "components",
+        "route": "/prime/components/FrostPrimeSystemsBlueprint",
+        "routeId": "FrostPrimeSystemsBlueprint",
+        "id": "Frost Prime Systems Blueprint"
+    },
+    "/prime/components/MesaPrimeChassisBlueprint": {
+        "title": "Mesa Prime Chassis",
+        "category": "components",
+        "route": "/prime/components/MesaPrimeChassisBlueprint",
+        "routeId": "MesaPrimeChassisBlueprint",
+        "id": "Mesa Prime Chassis Blueprint"
+    },
+    "/prime/components/VectisPrimeBarrel": {
+        "title": "Vectis Prime Barrel",
+        "category": "components",
+        "route": "/prime/components/VectisPrimeBarrel",
+        "routeId": "VectisPrimeBarrel",
+        "id": "Vectis Prime Barrel"
+    },
     "/prime/components/SybarisPrimeBlueprint": {
         "title": "Sybaris Prime Blueprint",
         "category": "components",
@@ -2057,13 +2204,6 @@
         "routeId": "TrinityPrimeNeuropticsBlueprint",
         "id": "Trinity Prime Neuroptics Blueprint"
     },
-    "/prime/components/VectisPrimeBarrel": {
-        "title": "Vectis Prime Barrel",
-        "category": "components",
-        "route": "/prime/components/VectisPrimeBarrel",
-        "routeId": "VectisPrimeBarrel",
-        "id": "Vectis Prime Barrel"
-    },
     "/prime/components/CalibanPrimeSystemsBlueprint": {
         "title": "Caliban Prime Systems",
         "category": "components",
@@ -2154,6 +2294,20 @@
         "route": "/prime/components/BroncoPrimeBarrel",
         "routeId": "BroncoPrimeBarrel",
         "id": "Bronco Prime Barrel"
+    },
+    "/prime/components/CitrinePrimeBlueprint": {
+        "title": "Citrine Prime Blueprint",
+        "category": "components",
+        "route": "/prime/components/CitrinePrimeBlueprint",
+        "routeId": "CitrinePrimeBlueprint",
+        "id": "Citrine Prime Blueprint"
+    },
+    "/prime/components/PerigalePrimeReceiver": {
+        "title": "Perigale Prime Receiver",
+        "category": "components",
+        "route": "/prime/components/PerigalePrimeReceiver",
+        "routeId": "PerigalePrimeReceiver",
+        "id": "Perigale Prime Receiver"
     },
     "/prime/components/SilvaAegisPrimeBlade": {
         "title": "Silva & Aegis Prime Blade",
@@ -2252,13 +2406,6 @@
         "route": "/prime/components/TenoraPrimeStock",
         "routeId": "TenoraPrimeStock",
         "id": "Tenora Prime Stock"
-    },
-    "/prime/components/BroncoPrimeBlueprint": {
-        "title": "Bronco Prime Blueprint",
-        "category": "components",
-        "route": "/prime/components/BroncoPrimeBlueprint",
-        "routeId": "BroncoPrimeBlueprint",
-        "id": "Bronco Prime Blueprint"
     },
     "/prime/components/MagnusPrimeBlueprint": {
         "title": "Magnus Prime Blueprint",
@@ -2519,6 +2666,27 @@
         "routeId": "LavosPrimeBlueprint",
         "id": "Lavos Prime Blueprint"
     },
+    "/prime/components/FrostPrimeBlueprint": {
+        "title": "Frost Prime Blueprint",
+        "category": "components",
+        "route": "/prime/components/FrostPrimeBlueprint",
+        "routeId": "FrostPrimeBlueprint",
+        "id": "Frost Prime Blueprint"
+    },
+    "/prime/components/RedeemerPrimeBlueprint": {
+        "title": "Redeemer Prime Blueprint",
+        "category": "components",
+        "route": "/prime/components/RedeemerPrimeBlueprint",
+        "routeId": "RedeemerPrimeBlueprint",
+        "id": "Redeemer Prime Blueprint"
+    },
+    "/prime/components/ReaperPrimeBlade": {
+        "title": "Reaper Prime Blade",
+        "category": "components",
+        "route": "/prime/components/ReaperPrimeBlade",
+        "routeId": "ReaperPrimeBlade",
+        "id": "Reaper Prime Blade"
+    },
     "/prime/components/GalatinePrimeBlueprint": {
         "title": "Galatine Prime Blueprint",
         "category": "components",
@@ -2652,13 +2820,6 @@
         "routeId": "GramPrimeHandle",
         "id": "Gram Prime Handle"
     },
-    "/prime/components/RedeemerPrimeBlueprint": {
-        "title": "Redeemer Prime Blueprint",
-        "category": "components",
-        "route": "/prime/components/RedeemerPrimeBlueprint",
-        "routeId": "RedeemerPrimeBlueprint",
-        "id": "Redeemer Prime Blueprint"
-    },
     "/prime/components/WukongPrimeNeuropticsBlueprint": {
         "title": "Wukong Prime Neuroptics",
         "category": "components",
@@ -2791,13 +2952,6 @@
         "route": "/prime/components/AkboltoPrimeLink",
         "routeId": "AkboltoPrimeLink",
         "id": "Akbolto Prime Link"
-    },
-    "/prime/components/MesaPrimeChassisBlueprint": {
-        "title": "Mesa Prime Chassis",
-        "category": "components",
-        "route": "/prime/components/MesaPrimeChassisBlueprint",
-        "routeId": "MesaPrimeChassisBlueprint",
-        "id": "Mesa Prime Chassis Blueprint"
     },
     "/prime/components/MiragePrimeSystemsBlueprint": {
         "title": "Mirage Prime Systems",
@@ -2952,6 +3106,55 @@
         "route": "/prime/components/VectisPrimeStock",
         "routeId": "VectisPrimeStock",
         "id": "Vectis Prime Stock"
+    },
+    "/prime/components/KompressaPrimeBarrel": {
+        "title": "Kompressa Prime Barrel",
+        "category": "components",
+        "route": "/prime/components/KompressaPrimeBarrel",
+        "routeId": "KompressaPrimeBarrel",
+        "id": "Kompressa Prime Barrel"
+    },
+    "/prime/components/RautaPrimeStock": {
+        "title": "Rauta Prime Stock",
+        "category": "components",
+        "route": "/prime/components/RautaPrimeStock",
+        "routeId": "RautaPrimeStock",
+        "id": "Rauta Prime Stock"
+    },
+    "/prime/components/SteflosPrimeReceiver": {
+        "title": "Steflos Prime Receiver",
+        "category": "components",
+        "route": "/prime/components/SteflosPrimeReceiver",
+        "routeId": "SteflosPrimeReceiver",
+        "id": "Steflos Prime Receiver"
+    },
+    "/prime/components/CalibanPrimeChassisBlueprint": {
+        "title": "Caliban Prime Chassis",
+        "category": "components",
+        "route": "/prime/components/CalibanPrimeChassisBlueprint",
+        "routeId": "CalibanPrimeChassisBlueprint",
+        "id": "Caliban Prime Chassis Blueprint"
+    },
+    "/prime/components/KullervoPrimeNeuropticsBlueprint": {
+        "title": "Kullervo Prime Neuroptics",
+        "category": "components",
+        "route": "/prime/components/KullervoPrimeNeuropticsBlueprint",
+        "routeId": "KullervoPrimeNeuropticsBlueprint",
+        "id": "Kullervo Prime Neuroptics Blueprint"
+    },
+    "/prime/components/GyrePrimeChassisBlueprint": {
+        "title": "Gyre Prime Chassis",
+        "category": "components",
+        "route": "/prime/components/GyrePrimeChassisBlueprint",
+        "routeId": "GyrePrimeChassisBlueprint",
+        "id": "Gyre Prime Chassis Blueprint"
+    },
+    "/prime/components/AfentisPrimeHandle": {
+        "title": "Afentis Prime Handle",
+        "category": "components",
+        "route": "/prime/components/AfentisPrimeHandle",
+        "routeId": "AfentisPrimeHandle",
+        "id": "Afentis Prime Handle"
     },
     "/prime/components/KronenPrimeBlade": {
         "title": "Kronen Prime Blade",
@@ -3359,6 +3562,34 @@
         "routeId": "AshPrimeNeuropticsBlueprint",
         "id": "Ash Prime Neuroptics Blueprint"
     },
+    "/prime/components/NyxPrimeNeuropticsBlueprint": {
+        "title": "Nyx Prime Neuroptics",
+        "category": "components",
+        "route": "/prime/components/NyxPrimeNeuropticsBlueprint",
+        "routeId": "NyxPrimeNeuropticsBlueprint",
+        "id": "Nyx Prime Neuroptics Blueprint"
+    },
+    "/prime/components/VoltPrimeChassisBlueprint": {
+        "title": "Volt Prime Chassis",
+        "category": "components",
+        "route": "/prime/components/VoltPrimeChassisBlueprint",
+        "routeId": "VoltPrimeChassisBlueprint",
+        "id": "Volt Prime Chassis Blueprint"
+    },
+    "/prime/components/ScindoPrimeBlueprint": {
+        "title": "Scindo Prime Blueprint",
+        "category": "components",
+        "route": "/prime/components/ScindoPrimeBlueprint",
+        "routeId": "ScindoPrimeBlueprint",
+        "id": "Scindo Prime Blueprint"
+    },
+    "/prime/components/ReaperPrimeHandle": {
+        "title": "Reaper Prime Handle",
+        "category": "components",
+        "route": "/prime/components/ReaperPrimeHandle",
+        "routeId": "ReaperPrimeHandle",
+        "id": "Reaper Prime Handle"
+    },
     "/prime/components/NekrosPrimeBlueprint": {
         "title": "Nekros Prime Blueprint",
         "category": "components",
@@ -3505,13 +3736,6 @@
         "route": "/prime/components/AthodaiPrimeReceiver",
         "routeId": "AthodaiPrimeReceiver",
         "id": "Athodai Prime Receiver"
-    },
-    "/prime/components/CalibanPrimeChassisBlueprint": {
-        "title": "Caliban Prime Chassis",
-        "category": "components",
-        "route": "/prime/components/CalibanPrimeChassisBlueprint",
-        "routeId": "CalibanPrimeChassisBlueprint",
-        "id": "Caliban Prime Chassis Blueprint"
     },
     "/prime/components/ZhugePrimeGrip": {
         "title": "Zhuge Prime Grip",
@@ -3758,13 +3982,6 @@
         "routeId": "SevagothPrimeChassisBlueprint",
         "id": "Sevagoth Prime Chassis Blueprint"
     },
-    "/prime/components/VadaryaPrimeReceiver": {
-        "title": "Vadarya Prime Receiver",
-        "category": "components",
-        "route": "/prime/components/VadaryaPrimeReceiver",
-        "routeId": "VadaryaPrimeReceiver",
-        "id": "Vadarya Prime Receiver"
-    },
     "/prime/components/GunsenPrimeHandle": {
         "title": "Gunsen Prime Handle",
         "category": "components",
@@ -3821,6 +4038,13 @@
         "routeId": "GyrePrimeBlueprint",
         "id": "Gyre Prime Blueprint"
     },
+    "/prime/components/NovaPrimeBlueprint": {
+        "title": "Nova Prime Blueprint",
+        "category": "components",
+        "route": "/prime/components/NovaPrimeBlueprint",
+        "routeId": "NovaPrimeBlueprint",
+        "id": "Nova Prime Blueprint"
+    },
     "/prime/components/NyxPrimeSystemsBlueprint": {
         "title": "Nyx Prime Systems",
         "category": "components",
@@ -3848,13 +4072,6 @@
         "route": "/prime/components/SomaPrimeStock",
         "routeId": "SomaPrimeStock",
         "id": "Soma Prime Stock"
-    },
-    "/prime/components/NovaPrimeBlueprint": {
-        "title": "Nova Prime Blueprint",
-        "category": "components",
-        "route": "/prime/components/NovaPrimeBlueprint",
-        "routeId": "NovaPrimeBlueprint",
-        "id": "Nova Prime Blueprint"
     },
     "/prime/components/SpiraPrimePouch": {
         "title": "Spira Prime Pouch",
@@ -3898,13 +4115,6 @@
         "routeId": "NyxPrimeChassisBlueprint",
         "id": "Nyx Prime Chassis Blueprint"
     },
-    "/prime/components/HikouPrimeBlueprint": {
-        "title": "Hikou Prime Blueprint",
-        "category": "components",
-        "route": "/prime/components/HikouPrimeBlueprint",
-        "routeId": "HikouPrimeBlueprint",
-        "id": "Hikou Prime Blueprint"
-    },
     "/prime/components/TigrisPrimeBlueprint": {
         "title": "Tigris Prime Blueprint",
         "category": "components",
@@ -3932,13 +4142,6 @@
         "route": "/prime/components/TrumnaPrimeBarrel",
         "routeId": "TrumnaPrimeBarrel",
         "id": "Trumna Prime Barrel"
-    },
-    "/prime/components/GyrePrimeChassisBlueprint": {
-        "title": "Gyre Prime Chassis",
-        "category": "components",
-        "route": "/prime/components/GyrePrimeChassisBlueprint",
-        "routeId": "GyrePrimeChassisBlueprint",
-        "id": "Gyre Prime Chassis Blueprint"
     },
     "/prime/components/XakuPrimeNeuropticsBlueprint": {
         "title": "Xaku Prime Neuroptics",
@@ -4115,13 +4318,6 @@
         "routeId": "ValkyrPrimeBlueprint",
         "id": "Valkyr Prime Blueprint"
     },
-    "/prime/components/VoltPrimeChassisBlueprint": {
-        "title": "Volt Prime Chassis",
-        "category": "components",
-        "route": "/prime/components/VoltPrimeChassisBlueprint",
-        "routeId": "VoltPrimeChassisBlueprint",
-        "id": "Volt Prime Chassis Blueprint"
-    },
     "/prime/components/SpiraPrimeBlade": {
         "title": "Spira Prime Blade",
         "category": "components",
@@ -4241,13 +4437,6 @@
         "routeId": "AkariusPrimeReceiver",
         "id": "Akarius Prime Receiver"
     },
-    "/prime/components/YareliPrimeChassisBlueprint": {
-        "title": "Yareli Prime Chassis",
-        "category": "components",
-        "route": "/prime/components/YareliPrimeChassisBlueprint",
-        "routeId": "YareliPrimeChassisBlueprint",
-        "id": "Yareli Prime Chassis Blueprint"
-    },
     "/prime/components/AcceltraPrimeBarrel": {
         "title": "Acceltra Prime Barrel",
         "category": "components",
@@ -4269,19 +4458,12 @@
         "routeId": "DualZorenPrimeBlueprint",
         "id": "Dual Zoren Prime Blueprint"
     },
-    "/prime/components/SteflosPrimeReceiver": {
-        "title": "Steflos Prime Receiver",
+    "/prime/components/KullervoPrimeChassisBlueprint": {
+        "title": "Kullervo Prime Chassis",
         "category": "components",
-        "route": "/prime/components/SteflosPrimeReceiver",
-        "routeId": "SteflosPrimeReceiver",
-        "id": "Steflos Prime Receiver"
-    },
-    "/prime/components/AkjagaraPrimeBarrel": {
-        "title": "Akjagara Prime Barrel",
-        "category": "components",
-        "route": "/prime/components/AkjagaraPrimeBarrel",
-        "routeId": "AkjagaraPrimeBarrel",
-        "id": "Akjagara Prime Barrel"
+        "route": "/prime/components/KullervoPrimeChassisBlueprint",
+        "routeId": "KullervoPrimeChassisBlueprint",
+        "id": "Kullervo Prime Chassis Blueprint"
     },
     "/prime/components/AkboltoPrimeBarrel": {
         "title": "Akbolto Prime Barrel",
@@ -4303,13 +4485,6 @@
         "route": "/prime/components/SevagothPrimeSystemsBlueprint",
         "routeId": "SevagothPrimeSystemsBlueprint",
         "id": "Sevagoth Prime Systems Blueprint"
-    },
-    "/prime/components/BoarPrimeStock": {
-        "title": "Boar Prime Stock",
-        "category": "components",
-        "route": "/prime/components/BoarPrimeStock",
-        "routeId": "BoarPrimeStock",
-        "id": "Boar Prime Stock"
     },
     "/prime/components/RhinoPrimeNeuropticsBlueprint": {
         "title": "Rhino Prime Neuroptics",
@@ -4352,13 +4527,6 @@
         "route": "/prime/components/BoltorPrimeBlueprint",
         "routeId": "BoltorPrimeBlueprint",
         "id": "Boltor Prime Blueprint"
-    },
-    "/prime/components/ScindoPrimeBlueprint": {
-        "title": "Scindo Prime Blueprint",
-        "category": "components",
-        "route": "/prime/components/ScindoPrimeBlueprint",
-        "routeId": "ScindoPrimeBlueprint",
-        "id": "Scindo Prime Blueprint"
     },
     "/prime/components/NyxPrimeBlueprint": {
         "title": "Nyx Prime Blueprint",
@@ -4416,13 +4584,6 @@
         "routeId": "CedoPrimeBlueprint",
         "id": "Cedo Prime Blueprint"
     },
-    "/prime/components/PerigalePrimeReceiver": {
-        "title": "Perigale Prime Receiver",
-        "category": "components",
-        "route": "/prime/components/PerigalePrimeReceiver",
-        "routeId": "PerigalePrimeReceiver",
-        "id": "Perigale Prime Receiver"
-    },
     "/prime/components/KestrelPrimeBlade": {
         "title": "Kestrel Prime Blade",
         "category": "components",
@@ -4436,13 +4597,6 @@
         "route": "/prime/components/YareliPrimeBlueprint",
         "routeId": "YareliPrimeBlueprint",
         "id": "Yareli Prime Blueprint"
-    },
-    "/prime/components/CorufellPrimeStock": {
-        "title": "Corufell Prime Stock",
-        "category": "components",
-        "route": "/prime/components/CorufellPrimeStock",
-        "routeId": "CorufellPrimeStock",
-        "id": "Corufell Prime Stock"
     },
     "/prime/components/ChromaPrimeNeuropticsBlueprint": {
         "title": "Chroma Prime Neuroptics",
@@ -4591,13 +4745,6 @@
         "routeId": "FrostPrimeChassisBlueprint",
         "id": "Frost Prime Chassis Blueprint"
     },
-    "/prime/components/ReaperPrimeHandle": {
-        "title": "Reaper Prime Handle",
-        "category": "components",
-        "route": "/prime/components/ReaperPrimeHandle",
-        "routeId": "ReaperPrimeHandle",
-        "id": "Reaper Prime Handle"
-    },
     "/prime/components/GunsenPrimeBlade": {
         "title": "Gunsen Prime Blade",
         "category": "components",
@@ -4618,13 +4765,6 @@
         "route": "/prime/components/LokiPrimeChassisBlueprint",
         "routeId": "LokiPrimeChassisBlueprint",
         "id": "Loki Prime Chassis Blueprint"
-    },
-    "/prime/components/FrostPrimeSystemsBlueprint": {
-        "title": "Frost Prime Systems",
-        "category": "components",
-        "route": "/prime/components/FrostPrimeSystemsBlueprint",
-        "routeId": "FrostPrimeSystemsBlueprint",
-        "id": "Frost Prime Systems Blueprint"
     },
     "/prime/components/BoPrimeBlueprint": {
         "title": "Bo Prime Blueprint",
@@ -4688,13 +4828,6 @@
         "route": "/prime/components/IvaraPrimeChassisBlueprint",
         "routeId": "IvaraPrimeChassisBlueprint",
         "id": "Ivara Prime Chassis Blueprint"
-    },
-    "/prime/components/KompressaPrimeBarrel": {
-        "title": "Kompressa Prime Barrel",
-        "category": "components",
-        "route": "/prime/components/KompressaPrimeBarrel",
-        "routeId": "KompressaPrimeBarrel",
-        "id": "Kompressa Prime Barrel"
     },
     "/prime/components/KogakePrimeGauntlet": {
         "title": "Kogake Prime Gauntlet",
@@ -4794,13 +4927,6 @@
         "routeId": "EuphonaPrimeBarrel",
         "id": "Euphona Prime Barrel"
     },
-    "/prime/components/ReaperPrimeBlade": {
-        "title": "Reaper Prime Blade",
-        "category": "components",
-        "route": "/prime/components/ReaperPrimeBlade",
-        "routeId": "ReaperPrimeBlade",
-        "id": "Reaper Prime Blade"
-    },
     "/prime/components/NovaPrimeChassisBlueprint": {
         "title": "Nova Prime Chassis",
         "category": "components",
@@ -4857,6 +4983,13 @@
         "routeId": "OberonPrimeNeuropticsBlueprint",
         "id": "Oberon Prime Neuroptics Blueprint"
     },
+    "/prime/components/LokiPrimeNeuropticsBlueprint": {
+        "title": "Loki Prime Neuroptics",
+        "category": "components",
+        "route": "/prime/components/LokiPrimeNeuropticsBlueprint",
+        "routeId": "LokiPrimeNeuropticsBlueprint",
+        "id": "Loki Prime Neuroptics Blueprint"
+    },
     "/prime/components/BallisticaPrimeReceiver": {
         "title": "Ballistica Prime Receiver",
         "category": "components",
@@ -4885,19 +5018,19 @@
         "routeId": "QuassusPrimeBlade",
         "id": "Quassus Prime Blade"
     },
-    "/prime/components/AfentisPrimeHandle": {
-        "title": "Afentis Prime Handle",
-        "category": "components",
-        "route": "/prime/components/AfentisPrimeHandle",
-        "routeId": "AfentisPrimeHandle",
-        "id": "Afentis Prime Handle"
-    },
     "/prime/components/RevenantPrimeBlueprint": {
         "title": "Revenant Prime Blueprint",
         "category": "components",
         "route": "/prime/components/RevenantPrimeBlueprint",
         "routeId": "RevenantPrimeBlueprint",
         "id": "Revenant Prime Blueprint"
+    },
+    "/prime/components/RautaPrimeBlueprint": {
+        "title": "Rauta Prime Blueprint",
+        "category": "components",
+        "route": "/prime/components/RautaPrimeBlueprint",
+        "routeId": "RautaPrimeBlueprint",
+        "id": "Rauta Prime Blueprint"
     },
     "/prime/components/StradavarPrimeBlueprint": {
         "title": "Stradavar Prime Blueprint",
@@ -4983,12 +5116,26 @@
         "routeId": "CalibanPrimeBlueprint",
         "id": "Caliban Prime Blueprint"
     },
+    "/prime/components/SteflosPrimeStock": {
+        "title": "Steflos Prime Stock",
+        "category": "components",
+        "route": "/prime/components/SteflosPrimeStock",
+        "routeId": "SteflosPrimeStock",
+        "id": "Steflos Prime Stock"
+    },
     "/prime/components/VaubanPrimeSystemsBlueprint": {
         "title": "Vauban Prime Systems",
         "category": "components",
         "route": "/prime/components/VaubanPrimeSystemsBlueprint",
         "routeId": "VaubanPrimeSystemsBlueprint",
         "id": "Vauban Prime Systems Blueprint"
+    },
+    "/prime/components/WyrmPrimeSystems": {
+        "title": "Wyrm Prime Systems",
+        "category": "components",
+        "route": "/prime/components/WyrmPrimeSystems",
+        "routeId": "WyrmPrimeSystems",
+        "id": "Wyrm Prime Systems"
     },
     "/prime/components/VaubanPrimeNeuropticsBlueprint": {
         "title": "Vauban Prime Neuroptics",
@@ -5060,13 +5207,6 @@
         "routeId": "NidusPrimeSystemsBlueprint",
         "id": "Nidus Prime Systems Blueprint"
     },
-    "/prime/components/MagPrimeChassisBlueprint": {
-        "title": "Mag Prime Chassis",
-        "category": "components",
-        "route": "/prime/components/MagPrimeChassisBlueprint",
-        "routeId": "MagPrimeChassisBlueprint",
-        "id": "Mag Prime Chassis Blueprint"
-    },
     "/prime/components/EmberPrimeChassisBlueprint": {
         "title": "Ember Prime Chassis",
         "category": "components",
@@ -5081,26 +5221,12 @@
         "routeId": "BansheePrimeChassisBlueprint",
         "id": "Banshee Prime Chassis Blueprint"
     },
-    "/prime/components/ScindoPrimeHandle": {
-        "title": "Scindo Prime Handle",
+    "/prime/components/BoarPrimeBlueprint": {
+        "title": "Boar Prime Blueprint",
         "category": "components",
-        "route": "/prime/components/ScindoPrimeHandle",
-        "routeId": "ScindoPrimeHandle",
-        "id": "Scindo Prime Handle"
-    },
-    "/prime/components/CitrinePrimeBlueprint": {
-        "title": "Citrine Prime Blueprint",
-        "category": "components",
-        "route": "/prime/components/CitrinePrimeBlueprint",
-        "routeId": "CitrinePrimeBlueprint",
-        "id": "Citrine Prime Blueprint"
-    },
-    "/prime/components/DaikyuPrimeUpperLimb": {
-        "title": "Daikyu Prime Upper Limb",
-        "category": "components",
-        "route": "/prime/components/DaikyuPrimeUpperLimb",
-        "routeId": "DaikyuPrimeUpperLimb",
-        "id": "Daikyu Prime Upper Limb"
+        "route": "/prime/components/BoarPrimeBlueprint",
+        "routeId": "BoarPrimeBlueprint",
+        "id": "Boar Prime Blueprint"
     },
     "/prime/components/CorvasPrimeBarrel": {
         "title": "Corvas Prime Barrel",
@@ -5108,27 +5234,6 @@
         "route": "/prime/components/CorvasPrimeBarrel",
         "routeId": "CorvasPrimeBarrel",
         "id": "Corvas Prime Barrel"
-    },
-    "/prime/components/SteflosPrimeStock": {
-        "title": "Steflos Prime Stock",
-        "category": "components",
-        "route": "/prime/components/SteflosPrimeStock",
-        "routeId": "SteflosPrimeStock",
-        "id": "Steflos Prime Stock"
-    },
-    "/prime/components/WyrmPrimeSystems": {
-        "title": "Wyrm Prime Systems",
-        "category": "components",
-        "route": "/prime/components/WyrmPrimeSystems",
-        "routeId": "WyrmPrimeSystems",
-        "id": "Wyrm Prime Systems"
-    },
-    "/prime/components/EquinoxPrimeSystemsBlueprint": {
-        "title": "Equinox Prime Systems",
-        "category": "components",
-        "route": "/prime/components/EquinoxPrimeSystemsBlueprint",
-        "routeId": "EquinoxPrimeSystemsBlueprint",
-        "id": "Equinox Prime Systems Blueprint"
     },
     "/prime/components/SarofangPrimeBlueprint": {
         "title": "Sarofang Prime Blueprint",
@@ -5144,12 +5249,19 @@
         "routeId": "GyrePrimeSystemsBlueprint",
         "id": "Gyre Prime Systems Blueprint"
     },
-    "/prime/components/FrostPrimeBlueprint": {
-        "title": "Frost Prime Blueprint",
+    "/prime/components/EquinoxPrimeSystemsBlueprint": {
+        "title": "Equinox Prime Systems",
         "category": "components",
-        "route": "/prime/components/FrostPrimeBlueprint",
-        "routeId": "FrostPrimeBlueprint",
-        "id": "Frost Prime Blueprint"
+        "route": "/prime/components/EquinoxPrimeSystemsBlueprint",
+        "routeId": "EquinoxPrimeSystemsBlueprint",
+        "id": "Equinox Prime Systems Blueprint"
+    },
+    "/prime/components/BoPrimeHandle": {
+        "title": "Bo Prime Handle",
+        "category": "components",
+        "route": "/prime/components/BoPrimeHandle",
+        "routeId": "BoPrimeHandle",
+        "id": "Bo Prime Handle"
     },
     "/prime/components/SicarusPrimeBarrel": {
         "title": "Sicarus Prime Barrel",
@@ -5157,20 +5269,6 @@
         "route": "/prime/components/SicarusPrimeBarrel",
         "routeId": "SicarusPrimeBarrel",
         "id": "Sicarus Prime Barrel"
-    },
-    "/prime/components/EmberPrimeNeuropticsBlueprint": {
-        "title": "Ember Prime Neuroptics",
-        "category": "components",
-        "route": "/prime/components/EmberPrimeNeuropticsBlueprint",
-        "routeId": "EmberPrimeNeuropticsBlueprint",
-        "id": "Ember Prime Neuroptics Blueprint"
-    },
-    "/prime/components/BoarPrimeBlueprint": {
-        "title": "Boar Prime Blueprint",
-        "category": "components",
-        "route": "/prime/components/BoarPrimeBlueprint",
-        "routeId": "BoarPrimeBlueprint",
-        "id": "Boar Prime Blueprint"
     },
     "/prime/components/KestrelPrimeGrip": {
         "title": "Kestrel Prime Grip",
@@ -5193,20 +5291,6 @@
         "routeId": "AnkyrosPrimeGauntlet",
         "id": "Ankyros Prime Gauntlet"
     },
-    "/prime/components/NyxPrimeNeuropticsBlueprint": {
-        "title": "Nyx Prime Neuroptics",
-        "category": "components",
-        "route": "/prime/components/NyxPrimeNeuropticsBlueprint",
-        "routeId": "NyxPrimeNeuropticsBlueprint",
-        "id": "Nyx Prime Neuroptics Blueprint"
-    },
-    "/prime/components/LokiPrimeNeuropticsBlueprint": {
-        "title": "Loki Prime Neuroptics",
-        "category": "components",
-        "route": "/prime/components/LokiPrimeNeuropticsBlueprint",
-        "routeId": "LokiPrimeNeuropticsBlueprint",
-        "id": "Loki Prime Neuroptics Blueprint"
-    },
     "/prime/components/PantheraPrimeReceiver": {
         "title": "Panthera Prime Receiver",
         "category": "components",
@@ -5220,6 +5304,20 @@
         "route": "/prime/components/RubicoPrimeBlueprint",
         "routeId": "RubicoPrimeBlueprint",
         "id": "Rubico Prime Blueprint"
+    },
+    "/prime/components/KullervoPrimeSystemsBlueprint": {
+        "title": "Kullervo Prime Systems",
+        "category": "components",
+        "route": "/prime/components/KullervoPrimeSystemsBlueprint",
+        "routeId": "KullervoPrimeSystemsBlueprint",
+        "id": "Kullervo Prime Systems Blueprint"
+    },
+    "/prime/components/CorufellPrimeBlueprint": {
+        "title": "Corufell Prime Blueprint",
+        "category": "components",
+        "route": "/prime/components/CorufellPrimeBlueprint",
+        "routeId": "CorufellPrimeBlueprint",
+        "id": "Corufell Prime Blueprint"
     },
     "/prime/components/TiberonPrimeBarrel": {
         "title": "Tiberon Prime Barrel",
@@ -5242,12 +5340,19 @@
         "routeId": "VadaryaPrimeBlueprint",
         "id": "Vadarya Prime Blueprint"
     },
-    "/prime/components/CorufellPrimeBlueprint": {
-        "title": "Corufell Prime Blueprint",
+    "/prime/components/RautaPrimeBarrel": {
+        "title": "Rauta Prime Barrel",
         "category": "components",
-        "route": "/prime/components/CorufellPrimeBlueprint",
-        "routeId": "CorufellPrimeBlueprint",
-        "id": "Corufell Prime Blueprint"
+        "route": "/prime/components/RautaPrimeBarrel",
+        "routeId": "RautaPrimeBarrel",
+        "id": "Rauta Prime Barrel"
+    },
+    "/prime/components/VitricaPrimeHandle": {
+        "title": "Vitrica Prime Handle",
+        "category": "components",
+        "route": "/prime/components/VitricaPrimeHandle",
+        "routeId": "VitricaPrimeHandle",
+        "id": "Vitrica Prime Handle"
     },
     "/prime/components/StyanaxPrimeChassisBlueprint": {
         "title": "Styanax Prime Chassis",
@@ -5256,12 +5361,12 @@
         "routeId": "StyanaxPrimeChassisBlueprint",
         "id": "Styanax Prime Chassis Blueprint"
     },
-    "/prime/components/AthodaiPrimeBarrel": {
-        "title": "Athodai Prime Barrel",
+    "/prime/components/KullervoPrimeBlueprint": {
+        "title": "Kullervo Prime Blueprint",
         "category": "components",
-        "route": "/prime/components/AthodaiPrimeBarrel",
-        "routeId": "AthodaiPrimeBarrel",
-        "id": "Athodai Prime Barrel"
+        "route": "/prime/components/KullervoPrimeBlueprint",
+        "routeId": "KullervoPrimeBlueprint",
+        "id": "Kullervo Prime Blueprint"
     },
     "/prime/components/CorufellPrimeReceiver": {
         "title": "Corufell Prime Receiver",
@@ -5270,20 +5375,6 @@
         "routeId": "CorufellPrimeReceiver",
         "id": "Corufell Prime Receiver"
     },
-    "/prime/components/StyanaxPrimeSystemsBlueprint": {
-        "title": "Styanax Prime Systems",
-        "category": "components",
-        "route": "/prime/components/StyanaxPrimeSystemsBlueprint",
-        "routeId": "StyanaxPrimeSystemsBlueprint",
-        "id": "Styanax Prime Systems Blueprint"
-    },
-    "/prime/components/AfentisPrimeBarrel": {
-        "title": "Afentis Prime Barrel",
-        "category": "components",
-        "route": "/prime/components/AfentisPrimeBarrel",
-        "routeId": "AfentisPrimeBarrel",
-        "id": "Afentis Prime Barrel"
-    },
     "/prime/components/CitrinePrimeChassisBlueprint": {
         "title": "Citrine Prime Chassis",
         "category": "components",
@@ -5291,12 +5382,19 @@
         "routeId": "CitrinePrimeChassisBlueprint",
         "id": "Citrine Prime Chassis Blueprint"
     },
-    "/prime/components/BoPrimeHandle": {
-        "title": "Bo Prime Handle",
+    "/prime/components/VitricaPrimeBlade": {
+        "title": "Vitrica Prime Blade",
         "category": "components",
-        "route": "/prime/components/BoPrimeHandle",
-        "routeId": "BoPrimeHandle",
-        "id": "Bo Prime Handle"
+        "route": "/prime/components/VitricaPrimeBlade",
+        "routeId": "VitricaPrimeBlade",
+        "id": "Vitrica Prime Blade"
+    },
+    "/prime/components/RautaPrimeReceiver": {
+        "title": "Rauta Prime Receiver",
+        "category": "components",
+        "route": "/prime/components/RautaPrimeReceiver",
+        "routeId": "RautaPrimeReceiver",
+        "id": "Rauta Prime Receiver"
     },
     "/prime/components/SteflosPrimeBlueprint": {
         "title": "Steflos Prime Blueprint",
@@ -5395,6 +5493,20 @@
         "route": "/prime/components/RivenSliver",
         "routeId": "RivenSliver",
         "id": "Riven Sliver"
+    },
+    "/prime/components/CarrierPrimeBuilt": {
+        "title": "Carrier Prime (Built)",
+        "category": "components",
+        "route": "/prime/components/CarrierPrimeBuilt",
+        "routeId": "CarrierPrimeBuilt",
+        "id": "Carrier Prime (Built)"
+    },
+    "/prime/components/WyrmPrimeBuilt": {
+        "title": "Wyrm Prime (Built)",
+        "category": "components",
+        "route": "/prime/components/WyrmPrimeBuilt",
+        "routeId": "WyrmPrimeBuilt",
+        "id": "Wyrm Prime (Built)"
     },
     "/prime/components/AkbroncoPrimeBroncoPrime": {
         "title": "Akbronco Prime Bronco Prime",
@@ -5536,6 +5648,27 @@
         "routeId": "AxiA23",
         "id": "Axi A23"
     },
+    "/prime/relics/AxiA24": {
+        "title": "Axi A24",
+        "category": "relics",
+        "route": "/prime/relics/AxiA24",
+        "routeId": "AxiA24",
+        "id": "Axi A24"
+    },
+    "/prime/relics/AxiA25": {
+        "title": "Axi A25",
+        "category": "relics",
+        "route": "/prime/relics/AxiA25",
+        "routeId": "AxiA25",
+        "id": "Axi A25"
+    },
+    "/prime/relics/AxiA27": {
+        "title": "Axi A27",
+        "category": "relics",
+        "route": "/prime/relics/AxiA27",
+        "routeId": "AxiA27",
+        "id": "Axi A27"
+    },
     "/prime/relics/AxiA3": {
         "title": "Axi A3",
         "category": "relics",
@@ -5598,6 +5731,13 @@
         "route": "/prime/relics/AxiB10",
         "routeId": "AxiB10",
         "id": "Axi B10"
+    },
+    "/prime/relics/AxiB13": {
+        "title": "Axi B13",
+        "category": "relics",
+        "route": "/prime/relics/AxiB13",
+        "routeId": "AxiB13",
+        "id": "Axi B13"
     },
     "/prime/relics/AxiB2": {
         "title": "Axi B2",
@@ -5689,6 +5829,13 @@
         "route": "/prime/relics/AxiC13",
         "routeId": "AxiC13",
         "id": "Axi C13"
+    },
+    "/prime/relics/AxiC14": {
+        "title": "Axi C14",
+        "category": "relics",
+        "route": "/prime/relics/AxiC14",
+        "routeId": "AxiC14",
+        "id": "Axi C14"
     },
     "/prime/relics/AxiC2": {
         "title": "Axi C2",
@@ -5822,6 +5969,13 @@
         "route": "/prime/relics/AxiF3",
         "routeId": "AxiF3",
         "id": "Axi F3"
+    },
+    "/prime/relics/AxiF6": {
+        "title": "Axi F6",
+        "category": "relics",
+        "route": "/prime/relics/AxiF6",
+        "routeId": "AxiF6",
+        "id": "Axi F6"
     },
     "/prime/relics/AxiG1": {
         "title": "Axi G1",
@@ -6033,6 +6187,20 @@
         "routeId": "AxiK12",
         "id": "Axi K12"
     },
+    "/prime/relics/AxiK13": {
+        "title": "Axi K13",
+        "category": "relics",
+        "route": "/prime/relics/AxiK13",
+        "routeId": "AxiK13",
+        "id": "Axi K13"
+    },
+    "/prime/relics/AxiK14": {
+        "title": "Axi K14",
+        "category": "relics",
+        "route": "/prime/relics/AxiK14",
+        "routeId": "AxiK14",
+        "id": "Axi K14"
+    },
     "/prime/relics/AxiK2": {
         "title": "Axi K2",
         "category": "relics",
@@ -6221,6 +6389,13 @@
         "route": "/prime/relics/AxiN2",
         "routeId": "AxiN2",
         "id": "Axi N2"
+    },
+    "/prime/relics/AxiN26": {
+        "title": "Axi N26",
+        "category": "relics",
+        "route": "/prime/relics/AxiN26",
+        "routeId": "AxiN26",
+        "id": "Axi N26"
     },
     "/prime/relics/AxiN3": {
         "title": "Axi N3",
@@ -6508,6 +6683,13 @@
         "route": "/prime/relics/AxiS21",
         "routeId": "AxiS21",
         "id": "Axi S21"
+    },
+    "/prime/relics/AxiS22": {
+        "title": "Axi S22",
+        "category": "relics",
+        "route": "/prime/relics/AxiS22",
+        "routeId": "AxiS22",
+        "id": "Axi S22"
     },
     "/prime/relics/AxiS3": {
         "title": "Axi S3",
@@ -6844,6 +7026,13 @@
         "route": "/prime/relics/LithA13",
         "routeId": "LithA13",
         "id": "Lith A13"
+    },
+    "/prime/relics/LithA14": {
+        "title": "Lith A14",
+        "category": "relics",
+        "route": "/prime/relics/LithA14",
+        "routeId": "LithA14",
+        "id": "Lith A14"
     },
     "/prime/relics/LithA2": {
         "title": "Lith A2",
@@ -7216,6 +7405,20 @@
         "routeId": "LithG14",
         "id": "Lith G14"
     },
+    "/prime/relics/LithG15": {
+        "title": "Lith G15",
+        "category": "relics",
+        "route": "/prime/relics/LithG15",
+        "routeId": "LithG15",
+        "id": "Lith G15"
+    },
+    "/prime/relics/LithG16": {
+        "title": "Lith G16",
+        "category": "relics",
+        "route": "/prime/relics/LithG16",
+        "routeId": "LithG16",
+        "id": "Lith G16"
+    },
     "/prime/relics/LithG2": {
         "title": "Lith G2",
         "category": "relics",
@@ -7503,6 +7706,20 @@
         "routeId": "LithM10",
         "id": "Lith M10"
     },
+    "/prime/relics/LithM11": {
+        "title": "Lith M11",
+        "category": "relics",
+        "route": "/prime/relics/LithM11",
+        "routeId": "LithM11",
+        "id": "Lith M11"
+    },
+    "/prime/relics/LithM12": {
+        "title": "Lith M12",
+        "category": "relics",
+        "route": "/prime/relics/LithM12",
+        "routeId": "LithM12",
+        "id": "Lith M12"
+    },
     "/prime/relics/LithM2": {
         "title": "Lith M2",
         "category": "relics",
@@ -7643,6 +7860,13 @@
         "routeId": "LithN2",
         "id": "Lith N2"
     },
+    "/prime/relics/LithN27": {
+        "title": "Lith N27",
+        "category": "relics",
+        "route": "/prime/relics/LithN27",
+        "routeId": "LithN27",
+        "id": "Lith N27"
+    },
     "/prime/relics/LithN3": {
         "title": "Lith N3",
         "category": "relics",
@@ -7720,12 +7944,26 @@
         "routeId": "LithO4",
         "id": "Lith O4"
     },
+    "/prime/relics/LithO8": {
+        "title": "Lith O8",
+        "category": "relics",
+        "route": "/prime/relics/LithO8",
+        "routeId": "LithO8",
+        "id": "Lith O8"
+    },
     "/prime/relics/LithP1": {
         "title": "Lith P1",
         "category": "relics",
         "route": "/prime/relics/LithP1",
         "routeId": "LithP1",
         "id": "Lith P1"
+    },
+    "/prime/relics/LithP10": {
+        "title": "Lith P10",
+        "category": "relics",
+        "route": "/prime/relics/LithP10",
+        "routeId": "LithP10",
+        "id": "Lith P10"
     },
     "/prime/relics/LithP2": {
         "title": "Lith P2",
@@ -7838,6 +8076,13 @@
         "route": "/prime/relics/LithR5",
         "routeId": "LithR5",
         "id": "Lith R5"
+    },
+    "/prime/relics/LithR6": {
+        "title": "Lith R6",
+        "category": "relics",
+        "route": "/prime/relics/LithR6",
+        "routeId": "LithR6",
+        "id": "Lith R6"
     },
     "/prime/relics/LithS1": {
         "title": "Lith S1",
@@ -8098,12 +8343,26 @@
         "routeId": "LithV11",
         "id": "Lith V11"
     },
+    "/prime/relics/LithV12": {
+        "title": "Lith V12",
+        "category": "relics",
+        "route": "/prime/relics/LithV12",
+        "routeId": "LithV12",
+        "id": "Lith V12"
+    },
     "/prime/relics/LithV2": {
         "title": "Lith V2",
         "category": "relics",
         "route": "/prime/relics/LithV2",
         "routeId": "LithV2",
         "id": "Lith V2"
+    },
+    "/prime/relics/LithV20": {
+        "title": "Lith V20",
+        "category": "relics",
+        "route": "/prime/relics/LithV20",
+        "routeId": "LithV20",
+        "id": "Lith V20"
     },
     "/prime/relics/LithV3": {
         "title": "Lith V3",
@@ -8322,6 +8581,13 @@
         "routeId": "MesoB10",
         "id": "Meso B10"
     },
+    "/prime/relics/MesoB14": {
+        "title": "Meso B14",
+        "category": "relics",
+        "route": "/prime/relics/MesoB14",
+        "routeId": "MesoB14",
+        "id": "Meso B14"
+    },
     "/prime/relics/MesoB2": {
         "title": "Meso B2",
         "category": "relics",
@@ -8399,6 +8665,13 @@
         "routeId": "MesoC11",
         "id": "Meso C11"
     },
+    "/prime/relics/MesoC16": {
+        "title": "Meso C16",
+        "category": "relics",
+        "route": "/prime/relics/MesoC16",
+        "routeId": "MesoC16",
+        "id": "Meso C16"
+    },
     "/prime/relics/MesoC2": {
         "title": "Meso C2",
         "category": "relics",
@@ -8461,6 +8734,13 @@
         "route": "/prime/relics/MesoD1",
         "routeId": "MesoD1",
         "id": "Meso D1"
+    },
+    "/prime/relics/MesoD10": {
+        "title": "Meso D10",
+        "category": "relics",
+        "route": "/prime/relics/MesoD10",
+        "routeId": "MesoD10",
+        "id": "Meso D10"
     },
     "/prime/relics/MesoD2": {
         "title": "Meso D2",
@@ -8573,6 +8853,13 @@
         "route": "/prime/relics/MesoE8",
         "routeId": "MesoE8",
         "id": "Meso E8"
+    },
+    "/prime/relics/MesoE9": {
+        "title": "Meso E9",
+        "category": "relics",
+        "route": "/prime/relics/MesoE9",
+        "routeId": "MesoE9",
+        "id": "Meso E9"
     },
     "/prime/relics/MesoF1": {
         "title": "Meso F1",
@@ -9260,12 +9547,33 @@
         "routeId": "MesoS15",
         "id": "Meso S15"
     },
+    "/prime/relics/MesoS16": {
+        "title": "Meso S16",
+        "category": "relics",
+        "route": "/prime/relics/MesoS16",
+        "routeId": "MesoS16",
+        "id": "Meso S16"
+    },
     "/prime/relics/MesoS2": {
         "title": "Meso S2",
         "category": "relics",
         "route": "/prime/relics/MesoS2",
         "routeId": "MesoS2",
         "id": "Meso S2"
+    },
+    "/prime/relics/MesoS23": {
+        "title": "Meso S23",
+        "category": "relics",
+        "route": "/prime/relics/MesoS23",
+        "routeId": "MesoS23",
+        "id": "Meso S23"
+    },
+    "/prime/relics/MesoS24": {
+        "title": "Meso S24",
+        "category": "relics",
+        "route": "/prime/relics/MesoS24",
+        "routeId": "MesoS24",
+        "id": "Meso S24"
     },
     "/prime/relics/MesoS3": {
         "title": "Meso S3",
@@ -9435,12 +9743,33 @@
         "routeId": "MesoV17",
         "id": "Meso V17"
     },
+    "/prime/relics/MesoV18": {
+        "title": "Meso V18",
+        "category": "relics",
+        "route": "/prime/relics/MesoV18",
+        "routeId": "MesoV18",
+        "id": "Meso V18"
+    },
+    "/prime/relics/MesoV19": {
+        "title": "Meso V19",
+        "category": "relics",
+        "route": "/prime/relics/MesoV19",
+        "routeId": "MesoV19",
+        "id": "Meso V19"
+    },
     "/prime/relics/MesoV2": {
         "title": "Meso V2",
         "category": "relics",
         "route": "/prime/relics/MesoV2",
         "routeId": "MesoV2",
         "id": "Meso V2"
+    },
+    "/prime/relics/MesoV20": {
+        "title": "Meso V20",
+        "category": "relics",
+        "route": "/prime/relics/MesoV20",
+        "routeId": "MesoV20",
+        "id": "Meso V20"
     },
     "/prime/relics/MesoV3": {
         "title": "Meso V3",
@@ -9645,12 +9974,26 @@
         "routeId": "NeoA16",
         "id": "Neo A16"
     },
+    "/prime/relics/NeoA17": {
+        "title": "Neo A17",
+        "category": "relics",
+        "route": "/prime/relics/NeoA17",
+        "routeId": "NeoA17",
+        "id": "Neo A17"
+    },
     "/prime/relics/NeoA2": {
         "title": "Neo A2",
         "category": "relics",
         "route": "/prime/relics/NeoA2",
         "routeId": "NeoA2",
         "id": "Neo A2"
+    },
+    "/prime/relics/NeoA26": {
+        "title": "Neo A26",
+        "category": "relics",
+        "route": "/prime/relics/NeoA26",
+        "routeId": "NeoA26",
+        "id": "Neo A26"
     },
     "/prime/relics/NeoA3": {
         "title": "Neo A3",
@@ -9785,6 +10128,13 @@
         "routeId": "NeoC11",
         "id": "Neo C11"
     },
+    "/prime/relics/NeoC12": {
+        "title": "Neo C12",
+        "category": "relics",
+        "route": "/prime/relics/NeoC12",
+        "routeId": "NeoC12",
+        "id": "Neo C12"
+    },
     "/prime/relics/NeoC2": {
         "title": "Neo C2",
         "category": "relics",
@@ -9854,6 +10204,13 @@
         "route": "/prime/relics/NeoD10",
         "routeId": "NeoD10",
         "id": "Neo D10"
+    },
+    "/prime/relics/NeoD11": {
+        "title": "Neo D11",
+        "category": "relics",
+        "route": "/prime/relics/NeoD11",
+        "routeId": "NeoD11",
+        "id": "Neo D11"
     },
     "/prime/relics/NeoD2": {
         "title": "Neo D2",
@@ -10183,6 +10540,13 @@
         "route": "/prime/relics/NeoL4",
         "routeId": "NeoL4",
         "id": "Neo L4"
+    },
+    "/prime/relics/NeoL9": {
+        "title": "Neo L9",
+        "category": "relics",
+        "route": "/prime/relics/NeoL9",
+        "routeId": "NeoL9",
+        "id": "Neo L9"
     },
     "/prime/relics/NeoM1": {
         "title": "Neo M1",
@@ -10547,6 +10911,27 @@
         "route": "/prime/relics/NeoR5",
         "routeId": "NeoR5",
         "id": "Neo R5"
+    },
+    "/prime/relics/NeoR6": {
+        "title": "Neo R6",
+        "category": "relics",
+        "route": "/prime/relics/NeoR6",
+        "routeId": "NeoR6",
+        "id": "Neo R6"
+    },
+    "/prime/relics/NeoR7": {
+        "title": "Neo R7",
+        "category": "relics",
+        "route": "/prime/relics/NeoR7",
+        "routeId": "NeoR7",
+        "id": "Neo R7"
+    },
+    "/prime/relics/NeoR8": {
+        "title": "Neo R8",
+        "category": "relics",
+        "route": "/prime/relics/NeoR8",
+        "routeId": "NeoR8",
+        "id": "Neo R8"
     },
     "/prime/relics/NeoS1": {
         "title": "Neo S1",
@@ -12109,159 +12494,159 @@
         "routeId": "SeimeniCeres",
         "id": "Seimeni, Ceres"
     },
-    "/prime/missions/CyathEventEris": {
-        "title": "Cyath, Event: Eris",
+    "/prime/missions/CyathEventErisMortem": {
+        "title": "Cyath, Event: Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/CyathEventEris",
-        "routeId": "CyathEventEris",
-        "id": "Cyath, Event: Eris"
+        "route": "/prime/missions/CyathEventErisMortem",
+        "routeId": "CyathEventErisMortem",
+        "id": "Cyath, Event: Eris Mortem"
     },
-    "/prime/missions/CosisEventEris": {
-        "title": "Cosis, Event: Eris",
+    "/prime/missions/CosisEventErisMortem": {
+        "title": "Cosis, Event: Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/CosisEventEris",
-        "routeId": "CosisEventEris",
-        "id": "Cosis, Event: Eris"
+        "route": "/prime/missions/CosisEventErisMortem",
+        "routeId": "CosisEventErisMortem",
+        "id": "Cosis, Event: Eris Mortem"
     },
-    "/prime/missions/CandiruEventEris": {
-        "title": "Candiru, Event: Eris",
+    "/prime/missions/CandiruEventErisMortem": {
+        "title": "Candiru, Event: Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/CandiruEventEris",
-        "routeId": "CandiruEventEris",
-        "id": "Candiru, Event: Eris"
+        "route": "/prime/missions/CandiruEventErisMortem",
+        "routeId": "CandiruEventErisMortem",
+        "id": "Candiru, Event: Eris Mortem"
     },
-    "/prime/missions/BrugiaEris": {
-        "title": "Brugia, Eris",
+    "/prime/missions/BrugiaErisMortem": {
+        "title": "Brugia, Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/BrugiaEris",
-        "routeId": "BrugiaEris",
-        "id": "Brugia, Eris"
+        "route": "/prime/missions/BrugiaErisMortem",
+        "routeId": "BrugiaErisMortem",
+        "id": "Brugia, Eris Mortem"
     },
-    "/prime/missions/LepisEventEris": {
-        "title": "Lepis, Event: Eris",
+    "/prime/missions/LepisEventErisMortem": {
+        "title": "Lepis, Event: Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/LepisEventEris",
-        "routeId": "LepisEventEris",
-        "id": "Lepis, Event: Eris"
+        "route": "/prime/missions/LepisEventErisMortem",
+        "routeId": "LepisEventErisMortem",
+        "id": "Lepis, Event: Eris Mortem"
     },
-    "/prime/missions/KalaAzarEris": {
-        "title": "Kala-Azar, Eris",
+    "/prime/missions/KalaAzarErisMortem": {
+        "title": "Kala-Azar, Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/KalaAzarEris",
-        "routeId": "KalaAzarEris",
-        "id": "Kala-Azar, Eris"
+        "route": "/prime/missions/KalaAzarErisMortem",
+        "routeId": "KalaAzarErisMortem",
+        "id": "Kala-Azar, Eris Mortem"
     },
-    "/prime/missions/HymenoEventEris": {
-        "title": "Hymeno, Event: Eris",
+    "/prime/missions/HymenoEventErisMortem": {
+        "title": "Hymeno, Event: Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/HymenoEventEris",
-        "routeId": "HymenoEventEris",
-        "id": "Hymeno, Event: Eris"
+        "route": "/prime/missions/HymenoEventErisMortem",
+        "routeId": "HymenoEventErisMortem",
+        "id": "Hymeno, Event: Eris Mortem"
     },
-    "/prime/missions/IsosEris": {
-        "title": "Isos, Eris",
+    "/prime/missions/IsosErisMortem": {
+        "title": "Isos, Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/IsosEris",
-        "routeId": "IsosEris",
-        "id": "Isos, Eris"
+        "route": "/prime/missions/IsosErisMortem",
+        "routeId": "IsosErisMortem",
+        "id": "Isos, Eris Mortem"
     },
-    "/prime/missions/GnathosEventEris": {
-        "title": "Gnathos, Event: Eris",
+    "/prime/missions/GnathosEventErisMortem": {
+        "title": "Gnathos, Event: Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/GnathosEventEris",
-        "routeId": "GnathosEventEris",
-        "id": "Gnathos, Event: Eris"
+        "route": "/prime/missions/GnathosEventErisMortem",
+        "routeId": "GnathosEventErisMortem",
+        "id": "Gnathos, Event: Eris Mortem"
     },
-    "/prime/missions/SporidEventEris": {
-        "title": "Sporid, Event: Eris",
+    "/prime/missions/SporidEventErisMortem": {
+        "title": "Sporid, Event: Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/SporidEventEris",
-        "routeId": "SporidEventEris",
-        "id": "Sporid, Event: Eris"
+        "route": "/prime/missions/SporidEventErisMortem",
+        "routeId": "SporidEventErisMortem",
+        "id": "Sporid, Event: Eris Mortem"
     },
-    "/prime/missions/IxodesEventEris": {
-        "title": "Ixodes, Event: Eris",
+    "/prime/missions/IxodesEventErisMortem": {
+        "title": "Ixodes, Event: Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/IxodesEventEris",
-        "routeId": "IxodesEventEris",
-        "id": "Ixodes, Event: Eris"
+        "route": "/prime/missions/IxodesEventErisMortem",
+        "routeId": "IxodesEventErisMortem",
+        "id": "Ixodes, Event: Eris Mortem"
     },
-    "/prime/missions/PhalanEventEris": {
-        "title": "Phalan, Event: Eris",
+    "/prime/missions/PhalanEventErisMortem": {
+        "title": "Phalan, Event: Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/PhalanEventEris",
-        "routeId": "PhalanEventEris",
-        "id": "Phalan, Event: Eris"
+        "route": "/prime/missions/PhalanEventErisMortem",
+        "routeId": "PhalanEventErisMortem",
+        "id": "Phalan, Event: Eris Mortem"
     },
-    "/prime/missions/OestrusEris": {
-        "title": "Oestrus, Eris",
+    "/prime/missions/OestrusErisMortem": {
+        "title": "Oestrus, Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/OestrusEris",
-        "routeId": "OestrusEris",
-        "id": "Oestrus, Eris"
+        "route": "/prime/missions/OestrusErisMortem",
+        "routeId": "OestrusErisMortem",
+        "id": "Oestrus, Eris Mortem"
     },
-    "/prime/missions/RanovaEventEris": {
-        "title": "Ranova, Event: Eris",
+    "/prime/missions/RanovaEventErisMortem": {
+        "title": "Ranova, Event: Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/RanovaEventEris",
-        "routeId": "RanovaEventEris",
-        "id": "Ranova, Event: Eris"
+        "route": "/prime/missions/RanovaEventErisMortem",
+        "routeId": "RanovaEventErisMortem",
+        "id": "Ranova, Event: Eris Mortem"
     },
-    "/prime/missions/PsoroEventEris": {
-        "title": "Psoro, Event: Eris",
+    "/prime/missions/PsoroEventErisMortem": {
+        "title": "Psoro, Event: Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/PsoroEventEris",
-        "routeId": "PsoroEventEris",
-        "id": "Psoro, Event: Eris"
+        "route": "/prime/missions/PsoroEventErisMortem",
+        "routeId": "PsoroEventErisMortem",
+        "id": "Psoro, Event: Eris Mortem"
     },
-    "/prime/missions/NimusEris": {
-        "title": "Nimus, Eris",
+    "/prime/missions/NimusErisMortem": {
+        "title": "Nimus, Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/NimusEris",
-        "routeId": "NimusEris",
-        "id": "Nimus, Eris"
+        "route": "/prime/missions/NimusErisMortem",
+        "routeId": "NimusErisMortem",
+        "id": "Nimus, Eris Mortem"
     },
-    "/prime/missions/AkkadEris": {
-        "title": "Akkad, Eris",
+    "/prime/missions/AkkadErisMortem": {
+        "title": "Akkad, Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/AkkadEris",
-        "routeId": "AkkadEris",
-        "id": "Akkad, Eris"
+        "route": "/prime/missions/AkkadErisMortem",
+        "routeId": "AkkadErisMortem",
+        "id": "Akkad, Eris Mortem"
     },
-    "/prime/missions/SpargaEventEris": {
-        "title": "Sparga, Event: Eris",
+    "/prime/missions/SpargaEventErisMortem": {
+        "title": "Sparga, Event: Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/SpargaEventEris",
-        "routeId": "SpargaEventEris",
-        "id": "Sparga, Event: Eris"
+        "route": "/prime/missions/SpargaEventErisMortem",
+        "routeId": "SpargaEventErisMortem",
+        "id": "Sparga, Event: Eris Mortem"
     },
-    "/prime/missions/XiniEris": {
-        "title": "Xini, Eris",
+    "/prime/missions/XiniErisMortem": {
+        "title": "Xini, Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/XiniEris",
-        "routeId": "XiniEris",
-        "id": "Xini, Eris"
+        "route": "/prime/missions/XiniErisMortem",
+        "routeId": "XiniErisMortem",
+        "id": "Xini, Eris Mortem"
     },
-    "/prime/missions/ViverEventEris": {
-        "title": "Viver, Event: Eris",
+    "/prime/missions/ViverEventErisMortem": {
+        "title": "Viver, Event: Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/ViverEventEris",
-        "routeId": "ViverEventEris",
-        "id": "Viver, Event: Eris"
+        "route": "/prime/missions/ViverEventErisMortem",
+        "routeId": "ViverEventErisMortem",
+        "id": "Viver, Event: Eris Mortem"
     },
-    "/prime/missions/ZabalaEris": {
-        "title": "Zabala, Eris",
+    "/prime/missions/ZabalaErisMortem": {
+        "title": "Zabala, Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/ZabalaEris",
-        "routeId": "ZabalaEris",
-        "id": "Zabala, Eris"
+        "route": "/prime/missions/ZabalaErisMortem",
+        "routeId": "ZabalaErisMortem",
+        "id": "Zabala, Eris Mortem"
     },
-    "/prime/missions/NaeglarEris": {
-        "title": "Naeglar, Eris",
+    "/prime/missions/NaeglarErisMortem": {
+        "title": "Naeglar, Eris Mortem",
         "category": "missions",
-        "route": "/prime/missions/NaeglarEris",
-        "routeId": "NaeglarEris",
-        "id": "Naeglar, Eris"
+        "route": "/prime/missions/NaeglarErisMortem",
+        "routeId": "NaeglarErisMortem",
+        "id": "Naeglar, Eris Mortem"
     },
     "/prime/missions/KappaSedna": {
         "title": "Kappa, Sedna",
@@ -13110,6 +13495,118 @@
         "routeId": "TheGuiltyDarkRefractoryDeimos",
         "id": "The Guilty, Dark Refractory, Deimos"
     },
+    "/prime/missions/AssassinationFornax": {
+        "title": "Assassination, Fornax",
+        "category": "missions",
+        "route": "/prime/missions/AssassinationFornax",
+        "routeId": "AssassinationFornax",
+        "id": "Assassination, Fornax"
+    },
+    "/prime/missions/VoidCascadeFornax": {
+        "title": "Void Cascade, Fornax",
+        "category": "missions",
+        "route": "/prime/missions/VoidCascadeFornax",
+        "routeId": "VoidCascadeFornax",
+        "id": "Void Cascade, Fornax"
+    },
+    "/prime/missions/MayhemFornax": {
+        "title": "Mayhem, Fornax",
+        "category": "missions",
+        "route": "/prime/missions/MayhemFornax",
+        "routeId": "MayhemFornax",
+        "id": "Mayhem, Fornax"
+    },
+    "/prime/missions/SurvivalFornax": {
+        "title": "Survival, Fornax",
+        "category": "missions",
+        "route": "/prime/missions/SurvivalFornax",
+        "routeId": "SurvivalFornax",
+        "id": "Survival, Fornax"
+    },
+    "/prime/missions/SpyFornax": {
+        "title": "Spy, Fornax",
+        "category": "missions",
+        "route": "/prime/missions/SpyFornax",
+        "routeId": "SpyFornax",
+        "id": "Spy, Fornax"
+    },
+    "/prime/missions/RacketFornax": {
+        "title": "Racket, Fornax",
+        "category": "missions",
+        "route": "/prime/missions/RacketFornax",
+        "routeId": "RacketFornax",
+        "id": "Racket, Fornax"
+    },
+    "/prime/missions/LastbloomLoungeToManifold90BfEventFornax": {
+        "title": "Lastbloom Lounge To Manifold 90-Bf, Event: Fornax",
+        "category": "missions",
+        "route": "/prime/missions/LastbloomLoungeToManifold90BfEventFornax",
+        "routeId": "LastbloomLoungeToManifold90BfEventFornax",
+        "id": "Lastbloom Lounge To Manifold 90-Bf, Event: Fornax"
+    },
+    "/prime/missions/Manifold90BfToLastbloomLoungeEventFornax": {
+        "title": "Manifold 90-Bf To Lastbloom Lounge, Event: Fornax",
+        "category": "missions",
+        "route": "/prime/missions/Manifold90BfToLastbloomLoungeEventFornax",
+        "routeId": "Manifold90BfToLastbloomLoungeEventFornax",
+        "id": "Manifold 90-Bf To Lastbloom Lounge, Event: Fornax"
+    },
+    "/prime/missions/Manifold90BfToElderRustgardenEventFornax": {
+        "title": "Manifold 90-Bf To Elder Rustgarden, Event: Fornax",
+        "category": "missions",
+        "route": "/prime/missions/Manifold90BfToElderRustgardenEventFornax",
+        "routeId": "Manifold90BfToElderRustgardenEventFornax",
+        "id": "Manifold 90-Bf To Elder Rustgarden, Event: Fornax"
+    },
+    "/prime/missions/ElderRustgardenToLastbloomLoungeEventFornax": {
+        "title": "Elder Rustgarden To Lastbloom Lounge, Event: Fornax",
+        "category": "missions",
+        "route": "/prime/missions/ElderRustgardenToLastbloomLoungeEventFornax",
+        "routeId": "ElderRustgardenToLastbloomLoungeEventFornax",
+        "id": "Elder Rustgarden To Lastbloom Lounge, Event: Fornax"
+    },
+    "/prime/missions/OlivinePerita": {
+        "title": "Olivine, Perita",
+        "category": "missions",
+        "route": "/prime/missions/OlivinePerita",
+        "routeId": "OlivinePerita",
+        "id": "Olivine, Perita"
+    },
+    "/prime/missions/OoidPerita": {
+        "title": "Ooid, Perita",
+        "category": "missions",
+        "route": "/prime/missions/OoidPerita",
+        "routeId": "OoidPerita",
+        "id": "Ooid, Perita"
+    },
+    "/prime/missions/GarnetPerita": {
+        "title": "Garnet, Perita",
+        "category": "missions",
+        "route": "/prime/missions/GarnetPerita",
+        "routeId": "GarnetPerita",
+        "id": "Garnet, Perita"
+    },
+    "/prime/missions/SilicaPerita": {
+        "title": "Silica, Perita",
+        "category": "missions",
+        "route": "/prime/missions/SilicaPerita",
+        "routeId": "SilicaPerita",
+        "id": "Silica, Perita"
+    },
+    "/prime/missions/CoralPerita": {
+        "title": "Coral, Perita",
+        "category": "missions",
+        "route": "/prime/missions/CoralPerita",
+        "routeId": "CoralPerita",
+        "id": "Coral, Perita"
+    },
+    "/prime/missions/BasaltPerita": {
+        "title": "Basalt, Perita",
+        "category": "missions",
+        "route": "/prime/missions/BasaltPerita",
+        "routeId": "BasaltPerita",
+        "id": "Basalt, Perita"
+    },
     "/prime/missions/EndlessTier1Duviri": {
         "title": "Endless: Tier 1, Duviri",
         "category": "missions",
@@ -13361,6 +13858,384 @@
         "route": "/prime/missions/PeregrineAxisPlutoProxima",
         "routeId": "PeregrineAxisPlutoProxima",
         "id": "Peregrine Axis, Pluto Proxima"
+    },
+    "/prime/missions/MPrimeMercury": {
+        "title": "M Prime, Mercury",
+        "category": "missions",
+        "route": "/prime/missions/MPrimeMercury",
+        "routeId": "MPrimeMercury",
+        "id": "M Prime, Mercury"
+    },
+    "/prime/missions/BoethiusMercury": {
+        "title": "Boethius, Mercury",
+        "category": "missions",
+        "route": "/prime/missions/BoethiusMercury",
+        "routeId": "BoethiusMercury",
+        "id": "Boethius, Mercury"
+    },
+    "/prime/missions/PantheonMercury": {
+        "title": "Pantheon, Mercury",
+        "category": "missions",
+        "route": "/prime/missions/PantheonMercury",
+        "routeId": "PantheonMercury",
+        "id": "Pantheon, Mercury"
+    },
+    "/prime/missions/OrbVallisVenus": {
+        "title": "Orb Vallis, Venus",
+        "category": "missions",
+        "route": "/prime/missions/OrbVallisVenus",
+        "routeId": "OrbVallisVenus",
+        "id": "Orb Vallis, Venus"
+    },
+    "/prime/missions/AphroditeVenus": {
+        "title": "Aphrodite, Venus",
+        "category": "missions",
+        "route": "/prime/missions/AphroditeVenus",
+        "routeId": "AphroditeVenus",
+        "id": "Aphrodite, Venus"
+    },
+    "/prime/missions/EGateVenus": {
+        "title": "E Gate, Venus",
+        "category": "missions",
+        "route": "/prime/missions/EGateVenus",
+        "routeId": "EGateVenus",
+        "id": "E Gate, Venus"
+    },
+    "/prime/missions/EPrimeEarth": {
+        "title": "E Prime, Earth",
+        "category": "missions",
+        "route": "/prime/missions/EPrimeEarth",
+        "routeId": "EPrimeEarth",
+        "id": "E Prime, Earth"
+    },
+    "/prime/missions/MarianaEarth": {
+        "title": "Mariana, Earth",
+        "category": "missions",
+        "route": "/prime/missions/MarianaEarth",
+        "routeId": "MarianaEarth",
+        "id": "Mariana, Earth"
+    },
+    "/prime/missions/EurasiaEarth": {
+        "title": "Eurasia, Earth",
+        "category": "missions",
+        "route": "/prime/missions/EurasiaEarth",
+        "routeId": "EurasiaEarth",
+        "id": "Eurasia, Earth"
+    },
+    "/prime/missions/PlainsofEidolonEarth": {
+        "title": "Plains of Eidolon, Earth",
+        "category": "missions",
+        "route": "/prime/missions/PlainsofEidolonEarth",
+        "routeId": "PlainsofEidolonEarth",
+        "id": "Plains of Eidolon, Earth"
+    },
+    "/prime/missions/AresMars": {
+        "title": "Ares, Mars",
+        "category": "missions",
+        "route": "/prime/missions/AresMars",
+        "routeId": "AresMars",
+        "id": "Ares, Mars"
+    },
+    "/prime/missions/VallisMars": {
+        "title": "Vallis, Mars",
+        "category": "missions",
+        "route": "/prime/missions/VallisMars",
+        "routeId": "VallisMars",
+        "id": "Vallis, Mars"
+    },
+    "/prime/missions/HellasMars": {
+        "title": "Hellas, Mars",
+        "category": "missions",
+        "route": "/prime/missions/HellasMars",
+        "routeId": "HellasMars",
+        "id": "Hellas, Mars"
+    },
+    "/prime/missions/UltorMars": {
+        "title": "Ultor, Mars",
+        "category": "missions",
+        "route": "/prime/missions/UltorMars",
+        "routeId": "UltorMars",
+        "id": "Ultor, Mars"
+    },
+    "/prime/missions/TharsisMars": {
+        "title": "Tharsis, Mars",
+        "category": "missions",
+        "route": "/prime/missions/TharsisMars",
+        "routeId": "TharsisMars",
+        "id": "Tharsis, Mars"
+    },
+    "/prime/missions/ThebeJupiter": {
+        "title": "Thebe, Jupiter",
+        "category": "missions",
+        "route": "/prime/missions/ThebeJupiter",
+        "routeId": "ThebeJupiter",
+        "id": "Thebe, Jupiter"
+    },
+    "/prime/missions/CarmeJupiter": {
+        "title": "Carme, Jupiter",
+        "category": "missions",
+        "route": "/prime/missions/CarmeJupiter",
+        "routeId": "CarmeJupiter",
+        "id": "Carme, Jupiter"
+    },
+    "/prime/missions/EnceladusSaturn": {
+        "title": "Enceladus, Saturn",
+        "category": "missions",
+        "route": "/prime/missions/EnceladusSaturn",
+        "routeId": "EnceladusSaturn",
+        "id": "Enceladus, Saturn"
+    },
+    "/prime/missions/KeelerSaturn": {
+        "title": "Keeler, Saturn",
+        "category": "missions",
+        "route": "/prime/missions/KeelerSaturn",
+        "routeId": "KeelerSaturn",
+        "id": "Keeler, Saturn"
+    },
+    "/prime/missions/TelestoSaturn": {
+        "title": "Telesto, Saturn",
+        "category": "missions",
+        "route": "/prime/missions/TelestoSaturn",
+        "routeId": "TelestoSaturn",
+        "id": "Telesto, Saturn"
+    },
+    "/prime/missions/CressidaUranus": {
+        "title": "Cressida, Uranus",
+        "category": "missions",
+        "route": "/prime/missions/CressidaUranus",
+        "routeId": "CressidaUranus",
+        "id": "Cressida, Uranus"
+    },
+    "/prime/missions/PuckUranus": {
+        "title": "Puck, Uranus",
+        "category": "missions",
+        "route": "/prime/missions/PuckUranus",
+        "routeId": "PuckUranus",
+        "id": "Puck, Uranus"
+    },
+    "/prime/missions/SycoraxUranus": {
+        "title": "Sycorax, Uranus",
+        "category": "missions",
+        "route": "/prime/missions/SycoraxUranus",
+        "routeId": "SycoraxUranus",
+        "id": "Sycorax, Uranus"
+    },
+    "/prime/missions/LarissaNeptune": {
+        "title": "Larissa, Neptune",
+        "category": "missions",
+        "route": "/prime/missions/LarissaNeptune",
+        "routeId": "LarissaNeptune",
+        "id": "Larissa, Neptune"
+    },
+    "/prime/missions/SaoNeptune": {
+        "title": "Sao, Neptune",
+        "category": "missions",
+        "route": "/prime/missions/SaoNeptune",
+        "routeId": "SaoNeptune",
+        "id": "Sao, Neptune"
+    },
+    "/prime/missions/NesoNeptune": {
+        "title": "Neso, Neptune",
+        "category": "missions",
+        "route": "/prime/missions/NesoNeptune",
+        "routeId": "NesoNeptune",
+        "id": "Neso, Neptune"
+    },
+    "/prime/missions/AcheronPluto": {
+        "title": "Acheron, Pluto",
+        "category": "missions",
+        "route": "/prime/missions/AcheronPluto",
+        "routeId": "AcheronPluto",
+        "id": "Acheron, Pluto"
+    },
+    "/prime/missions/NarcissusPluto": {
+        "title": "Narcissus, Pluto",
+        "category": "missions",
+        "route": "/prime/missions/NarcissusPluto",
+        "routeId": "NarcissusPluto",
+        "id": "Narcissus, Pluto"
+    },
+    "/prime/missions/MinthePluto": {
+        "title": "Minthe, Pluto",
+        "category": "missions",
+        "route": "/prime/missions/MinthePluto",
+        "routeId": "MinthePluto",
+        "id": "Minthe, Pluto"
+    },
+    "/prime/missions/PallasCeres": {
+        "title": "Pallas, Ceres",
+        "category": "missions",
+        "route": "/prime/missions/PallasCeres",
+        "routeId": "PallasCeres",
+        "id": "Pallas, Ceres"
+    },
+    "/prime/missions/KisteCeres": {
+        "title": "Kiste, Ceres",
+        "category": "missions",
+        "route": "/prime/missions/KisteCeres",
+        "routeId": "KisteCeres",
+        "id": "Kiste, Ceres"
+    },
+    "/prime/missions/LudiCeres": {
+        "title": "Ludi, Ceres",
+        "category": "missions",
+        "route": "/prime/missions/LudiCeres",
+        "routeId": "LudiCeres",
+        "id": "Ludi, Ceres"
+    },
+    "/prime/missions/SaxisErisMortem": {
+        "title": "Saxis, Eris Mortem",
+        "category": "missions",
+        "route": "/prime/missions/SaxisErisMortem",
+        "routeId": "SaxisErisMortem",
+        "id": "Saxis, Eris Mortem"
+    },
+    "/prime/missions/SoliumErisMortem": {
+        "title": "Solium, Eris Mortem",
+        "category": "missions",
+        "route": "/prime/missions/SoliumErisMortem",
+        "routeId": "SoliumErisMortem",
+        "id": "Solium, Eris Mortem"
+    },
+    "/prime/missions/AdaroSedna": {
+        "title": "Adaro, Sedna",
+        "category": "missions",
+        "route": "/prime/missions/AdaroSedna",
+        "routeId": "AdaroSedna",
+        "id": "Adaro, Sedna"
+    },
+    "/prime/missions/MaridSedna": {
+        "title": "Marid, Sedna",
+        "category": "missions",
+        "route": "/prime/missions/MaridSedna",
+        "routeId": "MaridSedna",
+        "id": "Marid, Sedna"
+    },
+    "/prime/missions/CharybdisSedna": {
+        "title": "Charybdis, Sedna",
+        "category": "missions",
+        "route": "/prime/missions/CharybdisSedna",
+        "routeId": "CharybdisSedna",
+        "id": "Charybdis, Sedna"
+    },
+    "/prime/missions/ArmarosEuropa": {
+        "title": "Armaros, Europa",
+        "category": "missions",
+        "route": "/prime/missions/ArmarosEuropa",
+        "routeId": "ArmarosEuropa",
+        "id": "Armaros, Europa"
+    },
+    "/prime/missions/MoraxEuropa": {
+        "title": "Morax, Europa",
+        "category": "missions",
+        "route": "/prime/missions/MoraxEuropa",
+        "routeId": "MoraxEuropa",
+        "id": "Morax, Europa"
+    },
+    "/prime/missions/BaalEuropa": {
+        "title": "Baal, Europa",
+        "category": "missions",
+        "route": "/prime/missions/BaalEuropa",
+        "routeId": "BaalEuropa",
+        "id": "Baal, Europa"
+    },
+    "/prime/missions/SorathEuropa": {
+        "title": "Sorath, Europa",
+        "category": "missions",
+        "route": "/prime/missions/SorathEuropa",
+        "routeId": "SorathEuropa",
+        "id": "Sorath, Europa"
+    },
+    "/prime/missions/KokabielEuropa": {
+        "title": "Kokabiel, Europa",
+        "category": "missions",
+        "route": "/prime/missions/KokabielEuropa",
+        "routeId": "KokabielEuropa",
+        "id": "Kokabiel, Europa"
+    },
+    "/prime/missions/RochePhobos": {
+        "title": "Roche, Phobos",
+        "category": "missions",
+        "route": "/prime/missions/RochePhobos",
+        "routeId": "RochePhobos",
+        "id": "Roche, Phobos"
+    },
+    "/prime/missions/SharplessPhobos": {
+        "title": "Sharpless, Phobos",
+        "category": "missions",
+        "route": "/prime/missions/SharplessPhobos",
+        "routeId": "SharplessPhobos",
+        "id": "Sharpless, Phobos"
+    },
+    "/prime/missions/HorendDeimos": {
+        "title": "Horend, Deimos",
+        "category": "missions",
+        "route": "/prime/missions/HorendDeimos",
+        "routeId": "HorendDeimos",
+        "id": "Horend, Deimos"
+    },
+    "/prime/missions/PhlegyasDeimos": {
+        "title": "Phlegyas, Deimos",
+        "category": "missions",
+        "route": "/prime/missions/PhlegyasDeimos",
+        "routeId": "PhlegyasDeimos",
+        "id": "Phlegyas, Deimos"
+    },
+    "/prime/missions/DirusDeimos": {
+        "title": "Dirus, Deimos",
+        "category": "missions",
+        "route": "/prime/missions/DirusDeimos",
+        "routeId": "DirusDeimos",
+        "id": "Dirus, Deimos"
+    },
+    "/prime/missions/ExequiasDeimos": {
+        "title": "Exequias, Deimos",
+        "category": "missions",
+        "route": "/prime/missions/ExequiasDeimos",
+        "routeId": "ExequiasDeimos",
+        "id": "Exequias, Deimos"
+    },
+    "/prime/missions/CambionDriftDeimos": {
+        "title": "Cambion Drift, Deimos",
+        "category": "missions",
+        "route": "/prime/missions/CambionDriftDeimos",
+        "routeId": "CambionDriftDeimos",
+        "id": "Cambion Drift, Deimos"
+    },
+    "/prime/missions/GrimaldiLua": {
+        "title": "Grimaldi, Lua",
+        "category": "missions",
+        "route": "/prime/missions/GrimaldiLua",
+        "routeId": "GrimaldiLua",
+        "id": "Grimaldi, Lua"
+    },
+    "/prime/missions/KoroKuvaFortress": {
+        "title": "Koro, Kuva Fortress",
+        "category": "missions",
+        "route": "/prime/missions/KoroKuvaFortress",
+        "routeId": "KoroKuvaFortress",
+        "id": "Koro, Kuva Fortress"
+    },
+    "/prime/missions/RotumaKuvaFortress": {
+        "title": "Rotuma, Kuva Fortress",
+        "category": "missions",
+        "route": "/prime/missions/RotumaKuvaFortress",
+        "routeId": "RotumaKuvaFortress",
+        "id": "Rotuma, Kuva Fortress"
+    },
+    "/prime/missions/TheDuviriExperienceDuviri": {
+        "title": "The Duviri Experience, Duviri",
+        "category": "missions",
+        "route": "/prime/missions/TheDuviriExperienceDuviri",
+        "routeId": "TheDuviriExperienceDuviri",
+        "id": "The Duviri Experience, Duviri"
+    },
+    "/prime/missions/TheLoneStoryDuviri": {
+        "title": "The Lone Story, Duviri",
+        "category": "missions",
+        "route": "/prime/missions/TheLoneStoryDuviri",
+        "routeId": "TheLoneStoryDuviri",
+        "id": "The Lone Story, Duviri"
     },
     "/prime/about": {
         "title": "About",

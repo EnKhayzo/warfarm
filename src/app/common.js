@@ -2304,9 +2304,6 @@ export function relicDropsComponent(rawRelic, rawComponent){
 
 export function getComponentsRelicsMergedRelicTab(trackedItems, router){
   const componentsRelicsMerged = trackedItems.reduce((acc, trackedItemId) => {
-    if(!acc.components) acc.components = [];
-    if(!acc.relics) acc.relics = [];
-
     const trackedItem = getObjectFromId(trackedItemId);
     if(trackedItem == null) { console.warn(`tracked item is null!`, trackedItemId); return acc; }
 
@@ -2340,7 +2337,7 @@ export function getComponentsRelicsMergedRelicTab(trackedItems, router){
     }
     
     return acc;
-  }, {});
+  }, { components: [], relics: [] });
 
   return componentsRelicsMerged;
 }

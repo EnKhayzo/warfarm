@@ -876,70 +876,70 @@
         "systemName": "Ceres"
     },
     "SolNode153": {
-        "id": "Brugia, Eris",
+        "id": "Brugia, Eris Mortem",
         "nodeId": "SolNode153",
         "name": "Brugia",
-        "systemName": "Eris"
+        "systemName": "Eris Mortem"
     },
     "SolNode164": {
-        "id": "Kala-azar, Eris",
+        "id": "Kala-Azar, Eris Mortem",
         "nodeId": "SolNode164",
-        "name": "Kala-azar",
-        "systemName": "Eris"
+        "name": "Kala-Azar",
+        "systemName": "Eris Mortem"
     },
     "SolNode162": {
-        "id": "Isos, Eris",
+        "id": "Isos, Eris Mortem",
         "nodeId": "SolNode162",
         "name": "Isos",
-        "systemName": "Eris"
+        "systemName": "Eris Mortem"
     },
     "SolNode171": {
-        "id": "Saxis, Eris",
+        "id": "Saxis, Eris Mortem",
         "nodeId": "SolNode171",
         "name": "Saxis",
-        "systemName": "Eris"
+        "systemName": "Eris Mortem"
     },
     "SolNode167": {
-        "id": "Oestrus, Eris",
+        "id": "Oestrus, Eris Mortem",
         "nodeId": "SolNode167",
         "name": "Oestrus",
-        "systemName": "Eris"
+        "systemName": "Eris Mortem"
     },
     "SolNode166": {
-        "id": "Nimus, Eris",
+        "id": "Nimus, Eris Mortem",
         "nodeId": "SolNode166",
         "name": "Nimus",
-        "systemName": "Eris"
+        "systemName": "Eris Mortem"
     },
     "SolNode173": {
-        "id": "Solium, Eris",
+        "id": "Solium, Eris Mortem",
         "nodeId": "SolNode173",
         "name": "Solium",
-        "systemName": "Eris"
+        "systemName": "Eris Mortem"
     },
     "ClanNode18": {
-        "id": "Akkad, Eris",
+        "id": "Akkad, Eris Mortem",
         "nodeId": "ClanNode18",
         "name": "Akkad",
-        "systemName": "Eris"
+        "systemName": "Eris Mortem"
     },
     "SolNode172": {
-        "id": "Xini, Eris",
+        "id": "Xini, Eris Mortem",
         "nodeId": "SolNode172",
         "name": "Xini",
-        "systemName": "Eris"
+        "systemName": "Eris Mortem"
     },
     "ClanNode19": {
-        "id": "Zabala, Eris",
+        "id": "Zabala, Eris Mortem",
         "nodeId": "ClanNode19",
         "name": "Zabala",
-        "systemName": "Eris"
+        "systemName": "Eris Mortem"
     },
     "SolNode175": {
-        "id": "Naeglar, Eris",
+        "id": "Naeglar, Eris Mortem",
         "nodeId": "SolNode175",
         "name": "Naeglar",
-        "systemName": "Eris"
+        "systemName": "Eris Mortem"
     },
     "SolNode177": {
         "id": "Kappa, Sedna",
@@ -1374,9 +1374,9 @@
         "systemName": "Lua"
     },
     "SolNode305": {
-        "id": "Stöfler, Lua",
+        "id": "StöFler, Lua",
         "nodeId": "SolNode305",
-        "name": "Stöfler",
+        "name": "StöFler",
         "systemName": "Lua"
     },
     "SolNode304": {
@@ -1612,6 +1612,78 @@
         "nodeId": "SolNode257",
         "name": "The Guilty",
         "systemName": "Dark Refractory, Deimos"
+    },
+    "TauNode102": {
+        "id": "Assassination, Fornax",
+        "nodeId": "TauNode102",
+        "name": "Assassination",
+        "systemName": "Fornax"
+    },
+    "TauNode104": {
+        "id": "Void Cascade, Fornax",
+        "nodeId": "TauNode104",
+        "name": "Void Cascade",
+        "systemName": "Fornax"
+    },
+    "TauNode112": {
+        "id": "Mayhem, Fornax",
+        "nodeId": "TauNode112",
+        "name": "Mayhem",
+        "systemName": "Fornax"
+    },
+    "TauNode124": {
+        "id": "Survival, Fornax",
+        "nodeId": "TauNode124",
+        "name": "Survival",
+        "systemName": "Fornax"
+    },
+    "TauNode122": {
+        "id": "Spy, Fornax",
+        "nodeId": "TauNode122",
+        "name": "Spy",
+        "systemName": "Fornax"
+    },
+    "TauNode120": {
+        "id": "Racket, Fornax",
+        "nodeId": "TauNode120",
+        "name": "Racket",
+        "systemName": "Fornax"
+    },
+    "TauNode151": {
+        "id": "Olivine, Perita",
+        "nodeId": "TauNode151",
+        "name": "Olivine",
+        "systemName": "Perita"
+    },
+    "TauNode152": {
+        "id": "Ooid, Perita",
+        "nodeId": "TauNode152",
+        "name": "Ooid",
+        "systemName": "Perita"
+    },
+    "TauNode153": {
+        "id": "Garnet, Perita",
+        "nodeId": "TauNode153",
+        "name": "Garnet",
+        "systemName": "Perita"
+    },
+    "TauNode154": {
+        "id": "Silica, Perita",
+        "nodeId": "TauNode154",
+        "name": "Silica",
+        "systemName": "Perita"
+    },
+    "TauNode155": {
+        "id": "Coral, Perita",
+        "nodeId": "TauNode155",
+        "name": "Coral",
+        "systemName": "Perita"
+    },
+    "TauNode156": {
+        "id": "Basalt, Perita",
+        "nodeId": "TauNode156",
+        "name": "Basalt",
+        "systemName": "Perita"
     },
     "MercuryHUB": {
         "id": "Larunda Relay, Mercury",

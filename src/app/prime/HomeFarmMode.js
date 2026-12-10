@@ -269,21 +269,27 @@ function VoidFissuresComponent(){
       try {
         // Fetch the JSON response from the URL
         const response = await fetch(`${glb.warfarmAPIUrl}/activemissions`);
+        if (!response.ok) throw new Error(`Failed to fetch active missions: ${response.status}`);
         
         // Parse the response as JSON
         const data = await response.json();
+        if (!Array.isArray(data)) throw new Error('Invalid active missions response');
+
+        // Live missions can include nodes added after the bundled dataset was built.
+        const knownFissures = data.filter(fissure => {
+          const nodeObj = com.getAPINodeObj(fissure?.Node);
+          return nodeObj != null && com.getObjectFromId(nodeObj.id) != null;
+        });
         
         // console.log(`set world state!`, data);
 
         // Update state with the fetched data
-        setWorldState(data);
+        setWorldState(knownFissures);
 
         if(setTimer) setTimeout(timerFunc, 1000);
 
-        if(data == null) setTimeout(() => fetchData(false), 5*60*1000); // 5 minutes
-        
         let targetDate = Date.now()+5*60*1000; // 5 minutes
-        const lowestDate = data.reduce((acc, fissure) => {
+        const lowestDate = knownFissures.reduce((acc, fissure) => {
           const fissureExpiryDate = com.accessDateAPI(fissure.Expiry);
           if(fissureExpiryDate < acc) acc = fissureExpiryDate;
 
