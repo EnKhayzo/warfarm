@@ -2036,6 +2036,13 @@ export const pathObjs = {
         "routeId": "MesaPrimeChassisBlueprint",
         "id": "Mesa Prime Chassis Blueprint"
     },
+    "/prime/components/CarrierPrimeBlueprint": {
+        "title": "Carrier Prime Blueprint",
+        "category": "components",
+        "route": "/prime/components/CarrierPrimeBlueprint",
+        "routeId": "CarrierPrimeBlueprint",
+        "id": "Carrier Prime Blueprint"
+    },
     "/prime/components/VectisPrimeBarrel": {
         "title": "Vectis Prime Barrel",
         "category": "components",
@@ -5144,13 +5151,6 @@ export const pathObjs = {
         "routeId": "VaubanPrimeNeuropticsBlueprint",
         "id": "Vauban Prime Neuroptics Blueprint"
     },
-    "/prime/components/CarrierPrimeBlueprint": {
-        "title": "Carrier Prime Blueprint",
-        "category": "components",
-        "route": "/prime/components/CarrierPrimeBlueprint",
-        "routeId": "CarrierPrimeBlueprint",
-        "id": "Carrier Prime Blueprint"
-    },
     "/prime/components/WispPrimeChassisBlueprint": {
         "title": "Wisp Prime Chassis",
         "category": "components",
@@ -5493,20 +5493,6 @@ export const pathObjs = {
         "route": "/prime/components/RivenSliver",
         "routeId": "RivenSliver",
         "id": "Riven Sliver"
-    },
-    "/prime/components/CarrierPrimeBuilt": {
-        "title": "Carrier Prime (Built)",
-        "category": "components",
-        "route": "/prime/components/CarrierPrimeBuilt",
-        "routeId": "CarrierPrimeBuilt",
-        "id": "Carrier Prime (Built)"
-    },
-    "/prime/components/WyrmPrimeBuilt": {
-        "title": "Wyrm Prime (Built)",
-        "category": "components",
-        "route": "/prime/components/WyrmPrimeBuilt",
-        "routeId": "WyrmPrimeBuilt",
-        "id": "Wyrm Prime (Built)"
     },
     "/prime/components/AkbroncoPrimeBroncoPrime": {
         "title": "Akbronco Prime Bronco Prime",
@@ -9770,6 +9756,13 @@ export const pathObjs = {
         "route": "/prime/relics/MesoV20",
         "routeId": "MesoV20",
         "id": "Meso V20"
+    },
+    "/prime/relics/MesoV21": {
+        "title": "Meso V21",
+        "category": "relics",
+        "route": "/prime/relics/MesoV21",
+        "routeId": "MesoV21",
+        "id": "Meso V21"
     },
     "/prime/relics/MesoV3": {
         "title": "Meso V3",

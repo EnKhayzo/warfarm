@@ -983,9 +983,9 @@
         "name": "Carrier Prime",
         "components": {
             "Carrier Prime Systems": true,
+            "Carrier Prime Blueprint": true,
             "Carrier Prime Carapace": true,
-            "Carrier Prime Cerebrum": true,
-            "Carrier Prime Blueprint": true
+            "Carrier Prime Cerebrum": true
         },
         "category": "items",
         "id": "Carrier Prime",

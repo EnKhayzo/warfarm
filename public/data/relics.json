@@ -945,11 +945,11 @@
                 "rarity": "common",
                 "perc": "25.33%"
             },
-            "Vectis Prime Barrel": {
+            "Carrier Prime Blueprint": {
                 "rarity": "common",
                 "perc": "25.33%"
             },
-            "Carrier Prime (Built)": {
+            "Vectis Prime Barrel": {
                 "rarity": "common",
                 "perc": "25.33%"
             }
@@ -19883,11 +19883,11 @@
                 "rarity": "common",
                 "perc": "25.33%"
             },
-            "Dakra Prime Handle": {
+            "Wyrm Prime Blueprint": {
                 "rarity": "common",
                 "perc": "25.33%"
             },
-            "Wyrm Prime (Built)": {
+            "Dakra Prime Handle": {
                 "rarity": "common",
                 "perc": "25.33%"
             }
@@ -19954,6 +19954,39 @@
                 "perc": "25.33%"
             },
             "Vadarya Prime Blueprint": {
+                "rarity": "common",
+                "perc": "25.33%"
+            }
+        },
+        "vaulted": true
+    },
+    "Meso V21": {
+        "name": "Meso V21",
+        "category": "relics",
+        "id": "Meso V21",
+        "tier": "Meso",
+        "rewards": {
+            "Vitrica Prime Handle": {
+                "rarity": "rare",
+                "perc": "2.00%"
+            },
+            "Kompressa Prime Receiver": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "2X Forma Blueprint": {
+                "rarity": "uncommon",
+                "perc": "11.00%"
+            },
+            "Kestrel Prime Blade": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Paris Prime Upper Limb": {
+                "rarity": "common",
+                "perc": "25.33%"
+            },
+            "Lex Prime Blueprint": {
                 "rarity": "common",
                 "perc": "25.33%"
             }
