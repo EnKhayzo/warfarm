@@ -217,7 +217,7 @@
         "isAnomalousItemComponent": false,
         "type": "Melee Weapon",
         "vaulted": false,
-        "ducats": 15
+        "ducats": 25
     },
     "Burston Prime Receiver": {
         "name": "Receiver",
@@ -1619,6 +1619,19 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Warframe",
+        "vaulted": false,
+        "ducats": 15
+    },
+    "Carrier Prime Blueprint": {
+        "name": "Blueprint",
+        "fullName": "Carrier Prime Blueprint",
+        "parentItem": "Carrier Prime",
+        "anomalous": false,
+        "category": "components",
+        "id": "Carrier Prime Blueprint",
+        "required": 1,
+        "isAnomalousItemComponent": false,
+        "type": "Companion",
         "vaulted": false,
         "ducats": 15
     },
@@ -5272,7 +5285,7 @@
         "required": 1,
         "isAnomalousItemComponent": false,
         "type": "Companion",
-        "vaulted": true,
+        "vaulted": false,
         "ducats": 15
     },
     "Loki Prime Blueprint": {
@@ -7393,19 +7406,6 @@
         "vaulted": true,
         "ducats": 100
     },
-    "Carrier Prime Blueprint": {
-        "name": "Blueprint",
-        "fullName": "Carrier Prime Blueprint",
-        "parentItem": "Carrier Prime",
-        "anomalous": false,
-        "category": "components",
-        "id": "Carrier Prime Blueprint",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Companion",
-        "vaulted": true,
-        "ducats": 15
-    },
     "Wisp Prime Chassis Blueprint": {
         "name": "Chassis",
         "fullName": "Wisp Prime Chassis",
@@ -7547,7 +7547,7 @@
         "isAnomalousItemComponent": false,
         "type": "Primary Weapon",
         "vaulted": false,
-        "ducats": 15
+        "ducats": 25
     },
     "Corvas Prime Barrel": {
         "name": "Barrel",
@@ -8030,34 +8030,6 @@
         "isAnomalousItemComponent": false,
         "type": "?",
         "vaulted": true
-    },
-    "Carrier Prime (Built)": {
-        "name": "Built",
-        "fullName": "Carrier Prime (Built)",
-        "parentItem": "Carrier Prime",
-        "anomalous": true,
-        "category": "components",
-        "id": "Carrier Prime (Built)",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Companion",
-        "builtItem": "Carrier Prime",
-        "sourceRewardName": "Carrier Prime",
-        "vaulted": false
-    },
-    "Wyrm Prime (Built)": {
-        "name": "Built",
-        "fullName": "Wyrm Prime (Built)",
-        "parentItem": "Wyrm Prime",
-        "anomalous": true,
-        "category": "components",
-        "id": "Wyrm Prime (Built)",
-        "required": 1,
-        "isAnomalousItemComponent": false,
-        "type": "Companion",
-        "builtItem": "Wyrm Prime",
-        "sourceRewardName": "Wyrm Prime",
-        "vaulted": false
     },
     "Akbronco Prime Bronco Prime": {
         "name": "Bronco Prime",
